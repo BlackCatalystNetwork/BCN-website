@@ -384,7 +384,9 @@ test('member stories leave out the No answers and off-rule rows', async () => {
   const { stories } = await import('../src/stories.ts');
   const rows = stories.map((s) => s.row);
   for (const r of [8, 12, 18, 11, 28, 30]) assert.ok(!rows.includes(r), `row ${r} must stay out`);
-  assert.equal(new Set(rows).size, rows.length, 'a story appears twice');
+  // Stories sent outside the sheet have no row, so they are told apart by their source instead.
+  const keys = stories.map((s) => s.row ?? s.source);
+  assert.equal(new Set(keys).size, keys.length, 'a story appears twice');
 });
 
 
