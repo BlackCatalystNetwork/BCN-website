@@ -33,7 +33,7 @@ export const stories: Story[] = [
   { row: 26, role: 'AML Associate',
     quote: 'Sometimes one person believing in you makes all the difference! … I walked into my interviews more confident and prepared … This community truly makes a difference!' },
 
-  { source: 'WhatsApp message to Banks 2026-12-03, sent by Banks 2026-12-06 (asked "Can i use this testimonial on the website?", answered "Of course")', role: 'Remote role',
+  { source: 'WhatsApp message to Banks 2026-12-03, sent by Banks 2026-12-06 (asked "Can i use this testimonial on the website?", answered "Of course")', role: 'Compliance (legal), remote',
     quote: 'Thank you for [the AI tool] … you gave us! Just landed a … job and it helped me for everything from CV to interview prep and case study. I even used it to make myself podcasts to listen to. … And it’s remote … Works beautifully with my masters.' },
   { source: 'new form, sent by Banks 2026-10-25 (share: Yes)', role: 'Consultant',
     quote: 'I responded to a post on the group regarding a role and [BCN] linked me up with the person. I shared my resume as requested & had a brief call with the person who then shared my resume with the company. Within three weeks, I had the initial HR call, interview and got an offer. Prior to this, I had been job searching for 6 months.' },
