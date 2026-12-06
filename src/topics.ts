@@ -1,7 +1,7 @@
 // Topic clusters for the guides on For job seekers, in the order of the filter buttons (content plan, Banks 2026-12-05).
 // Each guide picks one in /admin ("Topic"); public/admin/config.yml lists the same options.
-// "Hiring in Canada" holds the one employer guide. It stays listed on For job seekers for now (Banks 2026-12-05:
-// the employer pages are coming off the site until the business plan is final, and where this guide goes is open).
+// "Hiring in Canada" holds the one employer guide. It is off For job seekers (Banks, 2026-12-06: keep the hub for
+// job seekers) and linked from For employers instead; the guide's own page stays live and in the sitemap.
 export const TOPICS = [
   'Job search foundations',
   'Career pivots',
@@ -10,5 +10,5 @@ export const TOPICS = [
   'Hiring in Canada',
 ] as const;
 export type Topic = (typeof TOPICS)[number];
-// The clusters shown on For job seekers (all of them, for now)
-export const JOB_SEEKER_TOPICS = [...TOPICS];
+// The clusters shown on For job seekers: every topic except the employer one
+export const JOB_SEEKER_TOPICS = TOPICS.filter((t) => t !== 'Hiring in Canada');

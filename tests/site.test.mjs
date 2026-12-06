@@ -108,7 +108,11 @@ test('internal links point at pages that exist', () => {
 test('every guide is linked from at least two other pages, not just the guide list (internal links for search, 2026-11-15)', () => {
   const guides = pages.map((p) => p.path).filter((p) => /^resources\/[^/]+\/index\.html$/.test(p)).map((p) => `/${p.replace('index.html', '')}`);
   assert.ok(guides.length > 0, 'no guides found');
+  // The employer guide is off For job seekers (Banks, 2026-12-06) and linked from For employers, which is hidden
+  // for now: check it again once that page is back.
+  const employerGuide = '/resources/bcn-talent-vs-recruitment-agency-vs-posting-a-job/';
   for (const guide of guides) {
+    if (guide === employerGuide && !existsSync(join(dist, 'employers/index.html'))) continue;
     const from = pages.filter(({ path, html }) => `/${path.replace('index.html', '')}` !== guide && html.includes(`href="${guide}"`));
     assert.ok(from.length >= 2, `${guide} is linked from ${from.length} page(s); the More guides block should add more`);
   }
@@ -454,10 +458,13 @@ test('For job seekers lists every guide once in its cluster, plus three to start
   const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
   const guidesSection = hub.slice(hub.indexOf('id="guides"'));
   const list = guidesSection.slice(guidesSection.indexOf('data-guide-list'));
+  // The one employer guide lives on For employers, not here (Banks, 2026-12-06)
+  const employerGuides = ['bcn-talent-vs-recruitment-agency-vs-posting-a-job'];
   for (const g of guides) {
     const links = list.split(`href="/resources/${g}/"`).length - 1;
-    assert.equal(links, 1, `${g} should be listed once in the guide list`);
+    assert.equal(links, employerGuides.includes(g) ? 0 : 1, `${g} should be listed ${employerGuides.includes(g) ? 'nowhere' : 'once'} in the guide list`);
   }
+  assert.doesNotMatch(hub, /bcn-talent-vs-recruitment-agency/, 'the employer guide stays off For job seekers');
   const start = guidesSection.slice(0, guidesSection.indexOf('data-guide-filters'));
   assert.equal(start.split('<article').length - 1, 3, 'three Start here guides');
   for (const t of ['Job search foundations', 'Career pivots', 'Regulated professions', 'AI and future skills']) {
