@@ -1,24 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto, survey, talentFields } from '../site.config';
-// Aimed at employers first (Banks, 2026-10-24). The 90-day guarantee wording lives only in the BCN Talent
-// section of the For employers page (npm test enforces it). That page is off the site until the business plan
-// is final (Banks, 2026-12-05), so the buttons here go to Contact instead.
+import { site } from '../site.config';
+// Job seekers first (Banks, 2026-12-06): employer content is off the home page while For employers is hidden
+// until the business plan is final (2026-12-05). The old employer-first version (2026-10-24) is in git history;
+// bring it back together with the For employers page.
 ---
 <Base
-  title="Hire pre-screened Black professionals in Canada"
-  description="Hire pre-screened Black professionals for hard-to-fill roles across Canada through BCN Talent. Candidates never pay."
+  title="Land meaningful work in Canada"
+  description="Free career tools, guides and webinars for Black professionals and skilled newcomers building a career in Canada."
 >
   <section class="hero feature">
     <div class="wrap hero-grid">
       <div>
-        <h1>Hire pre-screened talent for hard-to-fill roles.</h1>
-        <p class="lead">BCN Talent connects employers with candidates from a community of 3,000+ Black professionals across Canada.</p>
+        <h1>Land meaningful work in Canada, faster.</h1>
+        <p class="lead">Free career tools, guides and webinars from a community of 3,000+ Black professionals across Canada.</p>
         <div class="actions">
-          <a class="btn" href="/contact/">Hire through BCN Talent</a>
-          <a class="btn ghost" href={mailto('BCN Talent: hiring')}>Contact us</a>
+          <a class="btn" href={site.careerApp}>Try the free career app</a>
+          <a class="btn ghost" href="/resources/">For job seekers</a>
         </div>
-        <p class="seeker">Looking for work? <a href={site.careerApp}>Try the free career app</a></p>
       </div>
       <img src="/images/photos/handshake.jpg" srcset="/images/photos/handshake-750.jpg 750w, /images/photos/handshake.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Two professionals shaking hands in an office" class="photo hero-photo" width="1200" height="900" fetchpriority="high" />
     </div>
@@ -26,29 +25,33 @@ import { site, mailto, survey, talentFields } from '../site.config';
 
   <section class="section soft">
     <div class="wrap">
-      <h2>Why employers hire through BCN</h2>
+      <h2>Free career tools</h2>
       <div class="photo-split why">
       <img src="/images/photos/team-review.jpg" srcset="/images/photos/team-review-750.jpg 750w, /images/photos/team-review.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Three professionals reviewing a document on a clipboard" class="photo" width="1200" height="900" loading="lazy" />
       <div class="grid">
         <div class="card">
           <div class="bar"></div>
-          <h3>Pre-screened candidates</h3>
-          <p>An in-house HR professional screens every candidate before you see them.</p>
+          <h3>Career app</h3>
+          <p>Match your international skills and past roles to Canadian job titles, and see which gaps to close next.</p>
+          <a class="more" href={site.careerApp}>Match my experience →</a>
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Experienced professionals</h3>
-          <p>{survey.threePlusYears} of the newer members we surveyed have 3 or more years of experience.</p>
+          <h3>Resume check</h3>
+          <p>Find what Canadian employers expect you to leave out, like your date of birth or a photo. No account needed.</p>
+          <a class="more" href="/tools/canadian-resume-checker/">Check my resume →</a>
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Nothing upfront</h3>
-          <p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p>
+          <h3>Job titles in Canada</h3>
+          <p>See what Canadian employers call the job you had before.</p>
+          <a class="more" href="/tools/canadian-job-titles-lookup/">Look up a title →</a>
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Certified Black business</h3>
-          <p>Black Entrepreneurs and Businesses of Canada Society, certificate #{site.bebc}.</p>
+          <h3>Work while you qualify</h3>
+          <p>For doctors, nurses, pharmacists, engineers and teachers: work you can start without a licence while you get one.</p>
+          <a class="more" href={site.workWhileYouQualify}>See start-now roles →</a>
         </div>
       </div>
       </div>
@@ -60,9 +63,12 @@ import { site, mailto, survey, talentFields } from '../site.config';
     <div class="wrap photo-split reverse">
       <img src="/images/photos/desk-work.jpg" srcset="/images/photos/desk-work-750.jpg 750w, /images/photos/desk-work.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A professional in a suit reviewing papers at a desk" class="photo" width="1200" height="900" loading="lazy" />
       <div>
-      <h2>Roles we fill</h2>
-      <p class="lead fields">{talentFields} Tell us the role you're struggling to fill.</p>
-      <div class="actions"><a class="btn" href="/contact/">Talk to us about a role</a></div>
+      <h2>Guides and webinars</h2>
+      <p class="lead fields">Guides on job searching, career changes and regulated professions in Canada, plus free online webinars.</p>
+      <div class="actions">
+        <a class="btn" href="/resources/#guides">Read the guides</a>
+        <a class="btn ghost" href="/webinars/">See webinars</a>
+      </div>
       </div>
     </div>
   </section>
@@ -71,14 +77,13 @@ import { site, mailto, survey, talentFields } from '../site.config';
     <div class="wrap photo-split">
       <img src="/images/photos/professional-white-polo.jpg" srcset="/images/photos/professional-white-polo-600.jpg 600w, /images/photos/professional-white-polo.jpg 900w" sizes="(max-width: 760px) 100vw, 45vw" alt="A smiling professional leaning against a wall outdoors" class="photo" width="900" height="1125" loading="lazy" />
       <div>
-        <h2>Looking for work?</h2>
-        <p class="lead">Free career app, resume template, videos and guides.</p>
-        <div class="actions"><a class="btn ghost" href="/resources/">For job seekers</a></div>
+        <h2>Member stories</h2>
+        <p class="lead">How members found work in Canada, shared by role.</p>
+        <div class="actions"><a class="btn ghost" href="/stories/">Read member stories</a></div>
       </div>
     </div>
   </section>
 </Base>
-
 <style>
   .hero { padding: 88px 0 72px; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
@@ -86,8 +91,6 @@ import { site, mailto, survey, talentFields } from '../site.config';
   .why { align-items: start; }
   .why .grid { grid-template-columns: repeat(2, 1fr); }
   @media (max-width: 560px) { .why .grid { grid-template-columns: 1fr; } }
-  .seeker { margin: 20px 0 0; }
-  .seeker a { display: inline-block; padding: 10px 0; font-weight: 600; }
   @media (max-width: 760px) {
     .hero { padding: 48px 0; }
     .hero-grid { grid-template-columns: 1fr; }
