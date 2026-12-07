@@ -24,6 +24,8 @@ export function parseFeed(xml, limit = 3) {
       thumbnail: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
     });
   }
+  // Playlist feeds list videos in playlist order (oldest first), so sort by date to keep newest first.
+  videos.sort((a, b) => (b.published?.getTime() ?? 0) - (a.published?.getTime() ?? 0));
   return videos.slice(0, limit);
 }
 
