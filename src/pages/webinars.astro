@@ -4,7 +4,7 @@ import { site, mailto } from '../site.config';
 import { webinars } from '../webinars';
 import { latestVideos, CHANNEL_URL } from '../lib/youtube.mjs';
 import { formatDate } from '../posts';
-const recordings = site.webinarPlaylistId ? await latestVideos(6, site.webinarPlaylistId) : [];
+const recordings = site.webinarPlaylistId ? await latestVideos(15, site.webinarPlaylistId) : [];
 // Link the playlist only when YouTube returned it, so a wrong ID never leaves a broken button.
 const playlistUrl = recordings.length > 0 ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
 const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks sends it from Gmail)
