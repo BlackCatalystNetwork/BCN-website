@@ -84,7 +84,8 @@ main .section h2:not(.prose h2):not(.card h2)::after { content: ''; display: blo
 
 .btn {
   display: inline-block;
-  padding: 0.8em 1.4em;
+  padding: 0.75em 1.4em;
+  line-height: 1.3;
   border-radius: 999px;
   background: var(--green-dark);
   color: #fff;
@@ -103,19 +104,21 @@ main .section h2:not(.prose h2):not(.card h2)::after { content: ''; display: blo
 .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
 .card {
   border: 0;
-  border-top: 5px solid var(--green);
-  box-shadow: 0 2px 0 rgba(3, 39, 66, 0.04), 0 10px 30px rgba(3, 39, 66, 0.08);
+  /* The coloured top edge is drawn inside the card (design check, 2026-12-12), so it stays an even 5px band
+     that follows the rounded corners instead of a thick border that tapers into them */
+  --edge: var(--green);
+  box-shadow: inset 0 5px 0 var(--edge), 0 2px 0 rgba(3, 39, 66, 0.04), 0 10px 30px rgba(3, 39, 66, 0.08);
   transition: transform 0.2s, box-shadow 0.2s;
   border-radius: var(--radius);
-  padding: 28px;
+  padding: 33px 28px 28px;
   background: #fff;
   display: flex;
   flex-direction: column;
 }
-.card:nth-child(4n+2) { border-top-color: var(--gold); }
-.card:nth-child(4n+3) { border-top-color: var(--blue); }
-.card:nth-child(4n+4) { border-top-color: var(--brown); }
-.card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(3, 39, 66, 0.14); }
+.card:nth-child(4n+2) { --edge: var(--gold); }
+.card:nth-child(4n+3) { --edge: var(--blue); }
+.card:nth-child(4n+4) { --edge: var(--brown); }
+.card:hover { transform: translateY(-4px); box-shadow: inset 0 5px 0 var(--edge), 0 16px 40px rgba(3, 39, 66, 0.14); }
 .card p { color: var(--muted); }
 .card .btn, .card .more { margin-top: auto; align-self: flex-start; }
 .card .more { font-weight: 600; text-decoration: none; display: inline-block; padding: 10px 0; }
@@ -123,6 +126,8 @@ main .section h2:not(.prose h2):not(.card h2)::after { content: ''; display: blo
 .bar { display: none; }
 
 .prose { max-width: 720px; }
+/* Comfortable reading lines: about 75 characters (design check, 2026-12-12) */
+.prose p, .prose li, .narrow > p { max-width: 68ch; }
 .prose h2 { margin-top: 1.6em; }
 .prose h3 { margin-top: 1.4em; }
 .prose table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; margin: 0 0 1.2em; }
@@ -131,13 +136,23 @@ main .section h2:not(.prose h2):not(.card h2)::after { content: ''; display: blo
 .prose img { border-radius: var(--radius); }
 .prose blockquote { margin: 0 0 1em; padding-left: 16px; border-left: 4px solid var(--green); color: var(--muted); }
 /* A quote that holds a list is a "next steps" callout: links to tools and related guides (content plan, 2026-12-05) */
-.prose blockquote:has(ul) { background: var(--soft); border: 1px solid var(--line); border-left: 4px solid var(--green-dark); border-radius: var(--radius); padding: 18px 22px; margin: 1.6em 0; color: var(--ink); }
+.prose blockquote:has(ul) { background: var(--soft); border: 1px solid var(--line); box-shadow: inset 4px 0 0 var(--green-dark); border-radius: var(--radius); padding: 18px 22px; margin: 1.6em 0; color: var(--ink); }
 .prose blockquote:has(ul) ul { margin: 0.4em 0 0; padding-left: 20px; }
 .prose blockquote:has(ul) li + li { margin-top: 6px; }
 .prose blockquote:has(ul) p { margin: 0; }
 
-.skip { position: absolute; left: -9999px; }
-.skip:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+.skip { position: absolute; left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; transform: translateY(-200%); }
+.skip:focus { transform: none; }
+
+/* Design check (Impeccable + Hallmark, 2026-12-12). Rules in DESIGN.md at the repo root. */
+/* A keyboard focus ring people can see: dark green on white and tinted bands, gold on navy */
+:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 2px; }
+.feature :focus-visible, .navy :focus-visible, .footer :focus-visible, footer :focus-visible { outline-color: var(--gold); }
+/* Even line endings: no one-word last lines under paragraphs, balanced headings */
+p, li { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
+/* Text field edges at 3:1 against the page, so people can see where to type */
+input, select, textarea { border-color: #7d8c98; }
 
 /* Photos (Banks, 2026-10-26): plain, no overlays or gradients. Free-licence stock in public/images/photos/. */
 /* Every page photo is the same 4:3 shape (Banks, 2026-11-28); the focus sits a little above centre so faces stay in. */
