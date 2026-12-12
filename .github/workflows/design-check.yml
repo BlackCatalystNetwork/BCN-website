@@ -1,0 +1,24 @@
+# Checks the built site for generic "AI-made" design habits with Impeccable's detector
+# (github.com/pbakaus/impeccable, rule-based, no AI, no account). Design check, 2026-12-12; BCN's look is in DESIGN.md.
+# Rules switched off, and why, are in .impeccable/config.json. Version pinned: upgrade on purpose.
+# It only reads the build: it never publishes anything.
+name: Design check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  impeccable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx --yes impeccable@4.13.8 detect --no-advisory --github dist/

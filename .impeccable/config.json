@@ -1,0 +1,25 @@
+{
+  "detector": {
+    "ignoreRules": [
+      "side-tab",
+      "flat-type-hierarchy",
+      "cramped-padding"
+    ],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marketing-buzzword",
+        "value": "*",
+        "files": [
+          "dist/resources/**"
+        ]
+      }
+    ],
+    "_why": {
+      "side-tab": "The coloured card edges are Banks's brand look (2026-12-05); DESIGN.md > Components",
+      "flat-type-hierarchy": "The file scan reads the smallest clamp() size; the rendered pages pass",
+      "cramped-padding": "The file scan misses the FAQ and table padding set in each component; the rendered pages pass",
+      "marketing-buzzword in guides": "Guides are Banks's own writing; change their wording only when she asks"
+    }
+  }
+}
