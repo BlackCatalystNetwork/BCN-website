@@ -13,8 +13,8 @@ interface Props {
   // Pages that shouldn't be in search results (the 404 page): noindex and no canonical (SEO audit, 2026-12-05)
   noindex?: boolean;
 }
-// The default share image is 1200x630; guide cover photos are 1200x675 (2026-11-29)
-const { title, description, image = '/images/social.png', imageHeight = 630, noindex = false } = Astro.props;
+// The default share image is 1200x630 and speaks to job seekers (2026-12-12; new name so link previews refresh); guide cover photos are 1200x675 (2026-11-29)
+const { title, description, image = '/images/social-job-seekers.png', imageHeight = 630, noindex = false } = Astro.props;
 // Google shows about 60 characters of a title, so the site name is added only when it still fits (2026-11-23)
 const withName = `${title} | ${site.name}`;
 const fullTitle = title === site.name || withName.length > 60 ? title : withName;
