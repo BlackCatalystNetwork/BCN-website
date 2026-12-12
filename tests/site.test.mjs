@@ -54,7 +54,7 @@ const banned = [
   // Roast Room, 2026-10-24: describe what BCN is, never what hiring through BCN does for an employer
   [/\bDEI\b|diversity targets|employment equity|50\s*[–-]\s*30/i, 'no DEI, equity or 50–30 claims until Banks clears them'],
   [/channels miss|and stay\b|stay longer/i, 'no unproven reach or retention claims'],
-  [/pre-arrival (track|preparation)/i, 'Pre-Arrival is parked with the Accelerator (AdebankeF/BCN: context/parked_offers.md)'],
+  [/pre-arrival (track|preparation)/i, 'Pre-Arrival is parked with the Accelerator (BlackCatalystNetwork/BCN: context/parked_offers.md)'],
 ];
 
 test('no page breaks a locked rule', () => {
@@ -80,6 +80,17 @@ test('For employers stays hidden until Banks brings it back', () => {
   for (const { path, html } of pages) assert.doesNotMatch(html, /href="(https:\/\/blackcatalystnetwork\.ca)?\/employers\/?"/, `${path}: links to the hidden employers page`);
   assert.doesNotMatch(readFileSync(join(dist, 'llms.txt'), 'utf8'), /\/employers\//, 'llms.txt links to the hidden employers page');
   assert.doesNotMatch(readFileSync(join(dist, 'sitemap-0.xml'), 'utf8'), /\/employers\//, 'sitemap lists the hidden employers page');
+  // Search engines and AI tools get the same BCN visitors see (critique, 2026-12-12): no BCN Talent terms in the
+  // llms.txt summary (the guides listed below it are live pages) or in the Organization schema on any page.
+  const summary = readFileSync(join(dist, 'llms.txt'), 'utf8').split('## Guides')[0];
+  const talentTerms = /90-day|only pay if you hire|pricing depends|BCN Talent|recruit/i;
+  assert.doesNotMatch(summary, talentTerms, 'llms.txt summary presents the hidden BCN Talent offer');
+  for (const { path, html } of pages) {
+    for (const [, block] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
+      const org = JSON.parse(block);
+      if (org['@type'] === 'Organization') assert.doesNotMatch(org.description, talentTerms, `${path}: Organization schema presents BCN Talent`);
+    }
+  }
 });
 
 test('the BCN Talent guarantee and the referral wording never mix', { skip: !employersLive && 'For employers is hidden' }, () => {
@@ -153,7 +164,7 @@ test('Cloudflare hosting: redirects, editor sign-in and weekly rebuild (Banks, 2
   // Security audit (2026-11-07): GitHub sign-in asks only for 'repo', its page sends its own headers,
   // and the weekly rebuild uses the exact wrangler in package.json
   const oauth = readFileSync(new URL('../worker/oauth.js', import.meta.url), 'utf8');
-  assert.match(oauth, /set\('scope', 'repo'\)/);
+  assert.match(oauth, /set\('scope', 'public_repo'\)/);
   assert.match(oauth, /'Content-Security-Policy': "default-src 'none'/);
   assert.doesNotMatch(readFileSync(new URL('../.github/workflows/weekly-rebuild.yml', import.meta.url), 'utf8'), /wrangler@/);
   assert.match(readFileSync(new URL('../package.json', import.meta.url), 'utf8'), /"wrangler": "\d+\.\d+\.\d+"/);

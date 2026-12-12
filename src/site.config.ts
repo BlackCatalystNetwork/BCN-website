@@ -10,6 +10,9 @@ export const site = {
   phone: '403-889-4257',
   // Mission and goal, Banks's words (2026-10-25); replace the 2026-05-03 mission. The goal is a target, never a result.
   mission: 'Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.',
+  // How search engines and AI tools describe BCN (Organization schema, llms.txt). Job seekers first while For employers is
+  // hidden (Banks, 2026-12-05). Same text as WEBSITE_ORG_DESCRIPTION in the career app's core/faq.py; change both together.
+  description: 'Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, with free career tools, guides, webinars and a community of 3,000+ Black professionals. Job seekers never pay.',
   goal: '1 million Black professionals and skilled newcomers working in their chosen field by 2050.',
   // Land acknowledgement (Banks, 2026-10-26): short version, footer only. Same text in the career app; change both together.
   landAcknowledgement: [

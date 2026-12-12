@@ -2,7 +2,7 @@
 # Log in with GitHub (sign-in runs on the site itself: worker/oauth.js); Publish commits to main and Cloudflare rebuilds the site.
 backend:
   name: github
-  repo: AdebankeF/BCN-website
+  repo: BlackCatalystNetwork/BCN-website
   branch: main
   commit_messages:
     create: 'Website: add "{{slug}}"'

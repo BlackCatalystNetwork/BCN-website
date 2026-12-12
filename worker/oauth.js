@@ -8,8 +8,9 @@ export async function auth(request, env) {
   const github = new URL('https://github.com/login/oauth/authorize');
   github.searchParams.set('client_id', env.GITHUB_CLIENT_ID);
   github.searchParams.set('redirect_uri', `${origin}/api/callback`);
-  // 'repo' is all Decap needs to save posts; 'user' (changing the GitHub profile) was never used
-  github.searchParams.set('scope', 'repo');
+  // 'public_repo' (2026-12-12): this repo is public, so the editor only needs write access to public repos. If the
+  // repo is ever made private again, change it back to 'repo' or sign-in will fail to save posts.
+  github.searchParams.set('scope', 'public_repo');
   github.searchParams.set('state', state);
   return new Response(null, {
     status: 302,

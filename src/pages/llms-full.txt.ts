@@ -15,7 +15,7 @@ export async function GET() {
   });
   const text = `# Black Catalyst Network: full guides
 
-> The full text of every guide on ${site.url}, for AI tools. The site summary, BCN's free tools and how BCN Talent works are in ${site.url}/llms.txt.
+> The full text of every guide on ${site.url}, for AI tools. The site summary, and BCN's free tools are in ${site.url}/llms.txt.
 
 ${guides.join('\n\n---\n\n')}
 `;

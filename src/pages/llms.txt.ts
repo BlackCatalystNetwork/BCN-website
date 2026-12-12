@@ -1,4 +1,5 @@
 // llms.txt: a plain summary of the site for AI tools (same public rules as every page).
+// Job seekers first (Banks, 2026-12-05: For employers is hidden), so BCN Talent terms stay out until that page returns.
 // Built at deploy time so every published guide is listed, including posts Banks adds through /admin.
 import { publishedPosts } from '../posts';
 import { site } from '../site.config';
@@ -8,18 +9,18 @@ export async function GET() {
   const guides = posts.map((p) => `- [${p.data.title}](${site.url}/resources/${p.id}/): ${p.data.description}`).join('\n');
   const text = `# Black Catalyst Network
 
-> Black Catalyst Network (BCN) connects employers with experienced Black professionals across Canada. BCN Talent, its recruitment service, finds and screens candidates for hard-to-fill professional roles. Employers pay nothing upfront and only pay if they hire; pricing depends on the role. Candidates never pay. BCN is a certified Black business (BEBC #B8001).
+> ${site.description} BCN is a certified Black business (BEBC #B8001).
 
 Mission: ${site.mission}
 Goal: ${site.goal}
 
 ## Quick facts
-- Who it's for: Black professionals and skilled newcomers in Canada, in all professional fields (not only tech), and the employers who want to hire them.
+- Who it's for: Black professionals and skilled newcomers in Canada, in all professional fields (not only tech).
 - Where: across Canada. BCN is incorporated in Calgary, Alberta.
 - Job seekers never pay. The career app, resume check, job title lookup, resume template, job tracker, webinars and guides are free.
-- BCN Talent (for employers): an in-house HR professional screens every candidate. Nothing upfront, and you only pay if you hire; pricing depends on the role. Placed candidates come with a 90-day replacement guarantee.
-- Community referrals are separate from BCN Talent: no vouching, no guarantees.
-- BCN does not give immigration or work permit advice, and BCN Talent does not fill roles that need a licence (engineering, healthcare, skilled trades).
+- Community referrals: no vouching, no guarantees.
+- BCN does not give immigration or work permit advice.
+- Employers who want to hire through BCN can get in touch through the Contact page.
 - Certified Black business: BEBC #${site.bebc} (Black Entrepreneurs and Businesses of Canada Society).
 - Full text of every guide: ${site.url}/llms-full.txt
 

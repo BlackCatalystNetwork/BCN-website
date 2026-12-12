@@ -22,7 +22,7 @@ It is a **separate Cloudflare Worker (`bcn-holiday`)** from the main website (`b
 Banks approves wishes. Claude drafts each intro email from info@ for every new grant offer or gift claim, and Banks presses Send. Nobody's details go to the other person until both have agreed. After an intro goes out, mark it "introduced" on `/review`, and mark the wish "granted" once it has happened.
 
 ## One-time setup in Cloudflare (Banks)
-1. **Create the Worker.** Workers & Pages → Create → Import a repository → `AdebankeF/BCN-website`. Name it `bcn-holiday`. Under advanced settings set **Root directory** to `holiday` and leave the build command empty. Deploy command: `npx wrangler deploy`. Under Build watch paths, include only `holiday/*` so blog posts don't rebuild it. The first deploy creates the `bcn-holiday` D1 database, and the tables are created on the first visit.
+1. **Create the Worker.** Workers & Pages → Create → Import a repository → `BlackCatalystNetwork/BCN-website`. Name it `bcn-holiday`. Under advanced settings set **Root directory** to `holiday` and leave the build command empty. Deploy command: `npx wrangler deploy`. Under Build watch paths, include only `holiday/*` so blog posts don't rebuild it. The first deploy creates the `bcn-holiday` D1 database, and the tables are created on the first visit.
 2. **Review password.** `bcn-holiday` → Settings → Variables and secrets → add a **Secret** called `REVIEW_PASSWORD`: a long passphrase (at least 12 characters) that only you know. This is what you type on `/review`.
 3. **Address.** `bcn-holiday` → Settings → Domains & routes → Add → Custom domain → `holiday.blackcatalystnetwork.ca`. This needs the domain's DNS on Cloudflare (main README, Hosting step 4). Until then the page works at the `bcn-holiday.<your-account>.workers.dev` address shown on the Worker's overview.
 
@@ -32,3 +32,7 @@ cd holiday
 printf 'REVIEW_PASSWORD=test-password-123\n' > .dev.vars
 npx wrangler dev
 ```
+
+## Tests
+
+`node --test holiday/tests/*.test.mjs` from the repo root (Node 22.23.4+; runs on every PR). It runs the real Worker against a SQLite stand-in for D1: privacy of contact details, the review password, gift claims (the last spot goes to one person, and a spot is never used up without its claim), daily limits, the closing date on every form and the Jan 31 deletion.

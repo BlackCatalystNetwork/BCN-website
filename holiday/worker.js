@@ -18,10 +18,15 @@ const clean = (v, max) => String(v ?? '').replace(/[\u0000-\u0008\u000b-\u001f\u
 const id = () => crypto.randomUUID();
 const token = () => [...crypto.getRandomValues(new Uint8Array(18))].map((b) => b.toString(16).padStart(2, '0')).join('');
 
+// If the HASH_SALT secret is ever missing, use a random salt that lives only in this Worker's memory, never a fixed
+// word in this public code: daily limits get a little looser, but nobody can rebuild an address from its hash.
+// (Made on first use: Workers can't make random numbers at start-up.)
+let fallbackSalt = '';
 async function ipHash(request, env) {
+  if (!env.HASH_SALT && !fallbackSalt) fallbackSalt = token() + token();
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
   const day = new Date().toISOString().slice(0, 10); // salted per day, so it can't be used to follow anyone
-  const data = new TextEncoder().encode(`${env.HASH_SALT || 'bcn-holiday'}|${day}|${ip}`);
+  const data = new TextEncoder().encode(`${env.HASH_SALT || fallbackSalt}|${day}|${ip}`);
   const digest = await crypto.subtle.digest('SHA-256', data);
   return [...new Uint8Array(digest)].slice(0, 12).map((b) => b.toString(16).padStart(2, '0')).join('');
 }
@@ -77,7 +82,6 @@ async function postWish(request, env) {
     || (via === 'email' ? !isEmail(contact) && 'Check your email address.' : !isPhone(contact) && 'Check your phone number, with the area code.')
     || (b.agree !== true && "Please confirm you're 18 or older and have read the privacy notice.");
   if (err) return bad(err);
-  if (Date.now() >= DELETE_ALL_AFTER) return bad('The Holiday Exchange has closed for this year.');
   const hash = await ipHash(request, env);
   if (await tooMany(env, 'wishes', hash, 3)) return bad("You've already sent a few wishes today. Please try again tomorrow.", 429);
   const removeToken = token();
@@ -140,11 +144,15 @@ async function postClaim(request, env) {
   if (!isEmail(email)) return bad('Add an email address so BCN can reach you.');
   const hash = await ipHash(request, env);
   if (await tooMany(env, 'claims', hash, 5)) return bad("You've claimed a few gifts today. Please try again tomorrow.", 429);
-  // Take one spot only while some are left, in one statement so two people can't take the last one.
-  const r = await env.DB.prepare("UPDATE offers SET left_count = left_count - 1 WHERE id = ? AND status = 'live' AND left_count > 0").bind(offerId).run();
-  if (!r.meta.changes) return bad('Sorry, that gift has all been claimed.', 409);
-  await env.DB.prepare('INSERT INTO claims (id, offer_id, name, how, email, ip_hash, created_at) VALUES (?,?,?,?,?,?,?)')
-    .bind(id(), offerId, name, how, email, hash, Date.now()).run();
+  // Record the claim and take one spot in one transaction (a D1 batch), and only while a spot is left: two people
+  // can't take the last one, and a spot is never used up without its claim being saved.
+  const spotLeft = "FROM offers WHERE id = ? AND status = 'live' AND left_count > 0";
+  const [claim] = await env.DB.batch([
+    env.DB.prepare(`INSERT INTO claims (id, offer_id, name, how, email, ip_hash, created_at) SELECT ?,?,?,?,?,?,? ${spotLeft}`)
+      .bind(id(), offerId, name, how, email, hash, Date.now(), offerId),
+    env.DB.prepare(`UPDATE offers SET left_count = left_count - 1 WHERE id = ? AND status = 'live' AND left_count > 0`).bind(offerId),
+  ]);
+  if (!claim.meta.changes) return bad('Sorry, that gift has all been claimed.', 409);
   return json({ ok: true });
 }
 
@@ -219,22 +227,26 @@ async function purge(env, now = Date.now()) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url); const p = url.pathname; const m = request.method;
-    try {
+    try { // each route is awaited, so a database error lands in the catch below and gets a plain message
       if (p.startsWith('/api/')) {
         await ensureSchema(env);
+        // Every public form closes on the deletion date (taking a wish down still works).
+        if (m === 'POST' && ['/api/wishes', '/api/grants', '/api/offers', '/api/claims'].includes(p) && Date.now() >= DELETE_ALL_AFTER) {
+          return bad('The Holiday Exchange has closed for this year.');
+        }
         if (p === '/api/config' && m === 'GET') return json({ open: Date.now() < DELETE_ALL_AFTER });
-        if (p === '/api/wishes' && m === 'GET') return listWishes(env);
-        if (p === '/api/wishes' && m === 'POST') return postWish(request, env);
-        if (p === '/api/remove' && m === 'POST') return removeWish(request, env);
-        if (p === '/api/grants' && m === 'POST') return postGrant(request, env);
-        if (p === '/api/offers' && m === 'GET') return listOffers(env);
-        if (p === '/api/offers' && m === 'POST') return postOffer(request, env);
-        if (p === '/api/claims' && m === 'POST') return postClaim(request, env);
+        if (p === '/api/wishes' && m === 'GET') return await listWishes(env);
+        if (p === '/api/wishes' && m === 'POST') return await postWish(request, env);
+        if (p === '/api/remove' && m === 'POST') return await removeWish(request, env);
+        if (p === '/api/grants' && m === 'POST') return await postGrant(request, env);
+        if (p === '/api/offers' && m === 'GET') return await listOffers(env);
+        if (p === '/api/offers' && m === 'POST') return await postOffer(request, env);
+        if (p === '/api/claims' && m === 'POST') return await postClaim(request, env);
         if (p.startsWith('/api/review')) {
           const problem = authProblem(request, env);
           if (problem) return bad(problem, 401);
-          if (p === '/api/review' && m === 'GET') return reviewData(env);
-          if (p === '/api/review' && m === 'POST') return reviewAction(request, env);
+          if (p === '/api/review' && m === 'GET') return await reviewData(env);
+          if (p === '/api/review' && m === 'POST') return await reviewAction(request, env);
         }
         return bad('Not found.', 404);
       }
