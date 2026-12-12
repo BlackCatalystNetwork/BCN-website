@@ -22,4 +22,4 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "CLOUDFLARE_API_TOKEN is not set yet"; exit 0; fi
-          npx wrangler deploy  # the exact wrangler in package.json, not whatever is newest
+          npx wrangler deploy  # runs npm test first (wrangler.jsonc), so a failed check stops the publish; the exact wrangler in package.json, not whatever is newest

@@ -29,9 +29,8 @@ export const organizationSchema = () => ({
     addressRegion: 'AB',
     addressCountry: 'CA',
   },
-  description:
-    'Black Catalyst Network connects employers with experienced Black professionals across Canada. ' +
-    'BCN Talent recruits for hard-to-fill professional roles; candidates never pay.',
+  // Job seekers first while For employers is hidden (Banks, 2026-12-05); same text as the career app's core/faq.py.
+  description: site.description,
   areaServed: { '@type': 'Country', name: 'Canada' },
   // Only profiles Banks confirmed (site.config.ts)
   sameAs: Object.values(site.social).filter(Boolean),

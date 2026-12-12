@@ -1,11 +1,12 @@
 // Cloudflare Workers settings for the website (Banks, 2026-10-26). Cloudflare runs `npx wrangler deploy`,
-// which first runs the build below, then serves dist/ as static files. Only /api/* wakes the Worker
+// which first runs the build below, then serves dist/ as static files. The build is `npm test` (2026-12-12): it builds the
+// site and checks the locked rules, so a page that breaks one is never published (blog posts from /admin included). Only /api/* wakes the Worker
 // (the blog editor's GitHub sign-in); every page is served straight from the static files.
 {
   "name": "bcn-website",
   "main": "worker/index.js",
   "compatibility_date": "2025-09-01",
-  "build": { "command": "npm run build" },
+  "build": { "command": "npm test" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
