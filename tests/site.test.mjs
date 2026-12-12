@@ -336,7 +336,7 @@ test('robots.txt, llms.txt and the share image are published', () => {
   assert.match(readFileSync(join(dist, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/blackcatalystnetwork\.ca\/sitemap-index\.xml/);
   const llms = readFileSync(join(dist, 'llms.txt'), 'utf8');
   for (const [pattern, why] of banned) assert.doesNotMatch(llms, pattern, `llms.txt: ${why}`);
-  assert.ok(existsSync(join(dist, 'images/social.png')));
+  assert.ok(existsSync(join(dist, 'images/social-job-seekers.png')));
 });
 
 // Search and AI answers check (2026-11-22): llms.txt and the sitemap follow the guides with nothing to maintain by hand
