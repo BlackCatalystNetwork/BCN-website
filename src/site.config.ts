@@ -21,6 +21,8 @@ export const site = {
     'We acknowledge and give gratitude to the many First Nations, Métis, and Inuit who have lived in and cared for these lands for generations and call Calgary home.',
   ],
   bebc: 'B8001',
+  // Founder credit in every footer, links Banks's portfolio (Banks, 2026-12-13). Same link as the career app footer; change both together.
+  founderPortfolio: 'https://banksfalade.ca',
   careerApp: 'https://careers.blackcatalystnetwork.ca',
   resumeTemplate: 'https://careers.blackcatalystnetwork.ca/careers/resume-template/',
   resumeCheck: 'https://careers.blackcatalystnetwork.ca/careers/resume-check/',
