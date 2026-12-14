@@ -29,6 +29,8 @@ export const site = {
   jobTitles: 'https://careers.blackcatalystnetwork.ca/careers/job-titles/',
   skillsByRole: 'https://careers.blackcatalystnetwork.ca/careers/skills/',
   workWhileYouQualify: 'https://careers.blackcatalystnetwork.ca/careers/work-while-you-qualify/',
+  // The career app's page for people planning to move (Banks, 2026-12-14)
+  beforeYouArrive: 'https://careers.blackcatalystnetwork.ca/careers/before-you-arrive/',
 
   // TODO(Banks): paste these in when ready.
   bookingUrl: 'https://calendar.app.google/YTeGdb58SaM6V5qJ6', // Google Calendar Appointment Schedule (Banks, 2026-10-24)
