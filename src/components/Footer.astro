@@ -9,56 +9,66 @@ const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Faceboo
     <div class="brand">
       <img src="/images/logo-white.png" alt="Black Catalyst Network" width="162" height="80" class="logo" />
       <div class="badge">
-        <img src="/images/bebc-emblem.webp" alt="BEBC certified Black-owned business emblem" width="76" height="76" />
+        <img src="/images/bebc-emblem.webp" alt="BEBC certified Black-owned business emblem" width="48" height="48" />
         <span>Certified Black Business<br /><b>#{site.bebc}</b></span>
+      </div>
+      <div class="socials" aria-label="Social media">
+        {socials.map(([k, url]) => <a href={url} aria-label={names[k]} title={names[k]}><span aria-hidden="true">{({ linkedin: "in", facebook: "f", x: "𝕏", instagram: "◎", youtube: "▶" } as Record<string, string>)[k]}</span></a>)}
       </div>
     </div>
     <nav aria-label="BCN">
-      <span class="head">BCN</span>
+      <span class="head">Explore BCN</span>
       {navLinks.map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>
     <nav aria-label="Career app">
-      <span class="head">Career app</span>
+      <span class="head">Free career tools</span>
       <a href={site.careerApp}>Career app</a>
       <a href={`${site.careerApp}/careers/hiring-across-canada/`}>Explore careers</a>
       <a href={site.resumeCheck}>Free resume check</a>
       <a href={site.jobTitles}>Job titles in Canada</a>
       <a href={site.resumeTemplate}>Free resume template</a>
-      <a href={`${site.careerApp}/terms/`}>Career app terms</a>
-      <a href={`${site.careerApp}/privacy/`}>Career app privacy</a>
+      <a href={site.beforeYouArrive}>Before you arrive</a>
     </nav>
     <div>
-      <span class="head">Contact</span>
+      <span class="head">Connect with us</span>
       <a href={`mailto:${site.email}`}>{site.email}</a>
       {site.phone && <a href={`tel:+1-${site.phone}`}>{site.phone}</a>}
       <span>{site.city}</span>
       {site.storyFormUrl && <a href={site.storyFormUrl}>Share your story</a>}
       {site.googleReviewUrl && <a href={site.googleReviewUrl}>Review us on Google</a>}
       {site.supportUrl && <a href={site.supportUrl}>Support BCN</a>}
-      {socials.map(([k, url]) => <a href={url}>{names[k]}</a>)}
     </div>
   </div>
   <div class="wrap land">
     {site.landAcknowledgement.map((line) => <p>{line}</p>)}
   </div>
-  <div class="wrap legal">© {new Date().getFullYear()} Black Catalyst Network Inc. · Built by <a href={site.founderPortfolio}>Adebanke "Banks" Falade</a> · <a href="/privacy/">Privacy</a></div>
+  <div class="wrap legal">
+    <span>© {new Date().getFullYear()} Black Catalyst Network Inc. · Built by <a href={site.founderPortfolio}>Adebanke "Banks" Falade</a></span>
+    <nav aria-label="Legal"><a href="/privacy/">Website privacy</a><a href={`${site.careerApp}/privacy/`}>App privacy</a><a href={`${site.careerApp}/terms/`}>App terms</a></nav>
+  </div>
 </footer>
 
 <style>
-  .footer { border-top: 5px solid var(--gold); background: var(--navy); color: #d4e2ec; padding: 48px 0 24px; font-size: 0.95rem; }
+  .footer { border-top: 5px solid var(--gold); background: var(--navy); color: #d4e2ec; padding: 32px 0 16px; font-size: .875rem; }
   .footer a { color: #fff; text-decoration: none; }
-  .footer a:hover { text-decoration: underline; color: #fff; }
-  .cols { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
-  .cols > nav, .cols > div { display: flex; flex-direction: column; }
-  .cols a { padding: 10px 0; }
-  .head { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #8fb0c4; }
-  .brand { gap: 16px !important; }
-  .logo { height: 48px; width: auto; align-self: flex-start; }
-  .badge { display: flex; align-items: center; gap: 12px; font-size: 0.8125rem; line-height: 1.35; }
-  .badge img { width: 76px; height: 76px; border-radius: 50%; background: #fff; padding: 3px; }
+  .footer a:hover { text-decoration: underline; }
+  .footer a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .cols { display: grid; gap: 24px; grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.35fr); align-items: start; }
+  .cols > nav, .cols > div { display: flex; flex-direction: column; min-width: 0; }
+  .cols a { padding: 4px 0; overflow-wrap: anywhere; line-height: 1.5; }
+  .head { font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); margin-bottom: 8px; }
+  .brand { gap: 12px; }
+  .logo { height: 48px; width: auto; max-width: 100%; object-fit: contain; align-self: flex-start; }
+  .badge { display: flex; align-items: center; gap: 8px; font-size: .8125rem; line-height: 1.35; }
+  .badge img { width: 48px; height: 48px; flex-shrink: 0; border-radius: 50%; background: #fff; padding: 3px; }
   .badge b { color: var(--gold); }
-  .land { border-top: 1px solid rgba(255, 255, 255, 0.15); margin-top: 40px; padding-top: 20px; font-size: 0.875rem; line-height: 1.5; }
-  .land p { margin: 0 0 6px; max-width: 62ch; }
-  .legal a { color: #8fb0c4; text-decoration: underline; display: inline-block; padding: 12px 0; }
-  .legal { border-top: 1px solid rgba(255, 255, 255, 0.15); margin-top: 20px; padding-top: 20px; color: #8fb0c4; font-size: 0.8125rem; }
+  .socials { display: flex; flex-wrap: wrap; gap: 6px; }
+  .socials a { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 1px solid rgba(255,255,255,.35); border-radius: 4px; font-weight: 700; }
+  .land { border-top: 1px solid rgba(255,255,255,.15); margin-top: 24px; padding-top: 14px; font-size: .8125rem; line-height: 1.55; }
+  .land p { margin: 0 0 6px; }
+  .legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 20px; border-top: 1px solid rgba(255,255,255,.15); margin-top: 12px; padding-top: 12px; color: #b5cbd9; font-size: .8125rem; }
+  .legal nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .legal a { color: inherit; text-decoration: underline; display: inline-block; padding: 4px 0; }
+  @media (max-width: 900px) { .cols { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; } .cols a, .legal a { min-height: 44px; display: inline-flex; align-items: center; } .socials a { width: 44px; height: 44px; } }
+  @media (max-width: 480px) { .cols { grid-template-columns: minmax(0,1fr); gap: 20px; } .footer { padding-top: 24px; } }
 </style>
