@@ -223,7 +223,8 @@ test('headings and menu use sentence case, like the career app', () => {
       const words = text(raw).trim().replace(/^\d+\.\s*/, '').split(/\s+/).slice(1); // "1. Master the…": the number isn't the first word
       for (const w of words) {
         const clean = w.replace(/[^\w'-]/g, '');
-        if (/^[A-Z][a-z]/.test(clean)) assert.match(clean, NAMES, `${path}: "${text(raw).trim()}" should be sentence case`);
+        // "Nigerian-trained": a name with a suffix keeps its capital (2026-12-16)
+        if (/^[A-Z][a-z]/.test(clean)) assert.match(clean.split('-')[0], NAMES, `${path}: "${text(raw).trim()}" should be sentence case`);
       }
     }
   }
