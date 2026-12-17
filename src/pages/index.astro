@@ -23,6 +23,18 @@ import { site } from '../site.config';
     </div>
   </section>
 
+  <section class="section" aria-labelledby="journey-heading">
+    <div class="wrap">
+      <h2 id="journey-heading">Where are you in your career journey?</h2>
+      <div class="grid journey-grid">
+        <div class="card"><h3>Moving to Canada</h3><p>Prepare for your Canadian career before you arrive.</p><a class="more" href={site.beforeYouArrive}>Prepare before arrival →</a></div>
+        <div class="card"><h3>Looking for work</h3><p>Find tools and guides for your next application.</p><a class="more" href="/resources/">Start your job search →</a></div>
+        <div class="card"><h3>Working towards a licence</h3><p>Explore roles you can do while you qualify.</p><a class="more" href={site.workWhileYouQualify}>Explore related roles →</a></div>
+        <div class="card"><h3>Changing careers</h3><p>See which Canadian roles match your experience.</p><a class="more" href={site.careerApp}>Match my experience →</a></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section soft">
     <div class="wrap">
       <h2>Free career tools</h2>
@@ -87,6 +99,7 @@ import { site } from '../site.config';
 <style>
   .hero { padding: 88px 0 72px; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .journey-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
   .fields { max-width: 760px; }
   .why { align-items: start; }
   .why .grid { grid-template-columns: repeat(2, 1fr); }
