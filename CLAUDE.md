@@ -84,3 +84,20 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - **Always merge your own pull requests into `main` without asking Banks first.** Open the PR, then merge it straight away.
 - **Never deploy.** Banks manages Cloudflare herself; merging to `main` is where your work stops.
 - Blog posts come from Banks through `/admin` and land as commits on `main`. Don't rewrite her posts without being asked.
+
+## Editorial and writing standards
+
+Applies to public website copy, career guides, newsletters, social posts, reports and user-facing app text.
+
+- Write for people, not search engines or AI detectors. Use plain, conversational Canadian English and sentence case.
+- Start with the actual information. Prefer specific examples, facts and firsthand experience over abstract claims.
+- Avoid corporate jargon, exaggerated adjectives, motivational filler, formulaic contrasts, repetitive sentence structures and unnecessary rhetorical questions.
+- Do not use em dashes. Vary sentence and paragraph lengths naturally.
+- Never invent statistics, testimonials, outcomes or user experiences. Distinguish verified facts from opinions and recommendations.
+- Preserve interviewees' voices, consent and anonymity. Do not manufacture emotional significance.
+- Avoid repeating the same point in the introduction, body and conclusion. Do not add a conclusion merely because an article is expected to have one.
+- Review every paragraph for usefulness. If removing it changes nothing, remove it.
+- Do not sacrifice accuracy or natural language to satisfy a prohibited-word list.
+- Before publishing, check that the content sounds like something a knowledgeable person would genuinely say to another person.
+
+Editorial reference: https://www.boki.io/blog/ai-phrases-to-avoid (guidance, not a rigid banned-word list).
