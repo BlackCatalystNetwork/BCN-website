@@ -44,7 +44,7 @@ const more = stories.slice(FEATURED);
 <style>
   .back { text-decoration: none; font-weight: 600; display: inline-block; margin-bottom: 16px; }
   .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-  .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .stories { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
   .stories figure { margin: 0; }
   .more-stories { margin-top: 24px; }
   .more-stories summary { list-style: none; cursor: pointer; }
