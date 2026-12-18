@@ -124,8 +124,8 @@ import { site } from '../site.config';
     border: 1px solid var(--line); border-radius: 12px; padding: 22px 20px;
     box-shadow: none; transition: border-color .15s, background-color .15s;
   }
-  .home-journey .card { position: relative; border-top: 3px solid var(--green-dark); }
-  .home-tools .card { border-top: 3px solid var(--gold); }
+  .home-journey .card { position: relative; box-shadow: inset 0 3px 0 var(--green-dark); }
+  .home-tools .card { box-shadow: inset 0 3px 0 var(--gold); }
   .home-journey .card:hover, .home-tools .card:hover { transform: none; box-shadow: none; border-color: var(--green-dark); }
   .home-journey .card h3, .home-tools .card h3 { font-size: 1.2rem; }
   .home-journey .card p, .home-tools .card p { font-size: .98rem; line-height: 1.55; }
