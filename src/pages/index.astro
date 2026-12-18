@@ -9,7 +9,7 @@ import { site } from '../site.config';
   title="Land meaningful work in Canada"
   description="Free career tools, guides and webinars for Black professionals and skilled newcomers building a career in Canada."
 >
-  <section class="hero feature">
+  <section class="hero feature home-hero">
     <div class="wrap hero-grid">
       <div>
         <h1>Land meaningful work in Canada, faster.</h1>
@@ -19,11 +19,11 @@ import { site } from '../site.config';
           <a class="btn ghost" href="/resources/">For job seekers</a>
         </div>
       </div>
-      <img src="/images/photos/handshake.jpg" srcset="/images/photos/handshake-750.jpg 750w, /images/photos/handshake.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Two professionals shaking hands in an office" class="photo hero-photo" width="1200" height="900" fetchpriority="high" />
+      <img src="/images/photos/team-review.jpg" srcset="/images/photos/team-review-750.jpg 750w, /images/photos/team-review.jpg 1200w" sizes="(max-width: 760px) 100vw, (max-width: 1440px) 50vw, 720px" alt="Three professionals reviewing a document on a clipboard" class="photo hero-photo" width="1200" height="900" fetchpriority="high" />
     </div>
   </section>
 
-  <section class="section" aria-labelledby="journey-heading">
+  <section class="section home-journey" aria-labelledby="journey-heading">
     <div class="wrap">
       <h2 id="journey-heading">Where are you in your career journey?</h2>
       <div class="grid journey-grid">
@@ -35,12 +35,10 @@ import { site } from '../site.config';
     </div>
   </section>
 
-  <section class="section soft">
+  <section class="section home-tools" aria-labelledby="tools-heading">
     <div class="wrap">
-      <h2>Free career tools</h2>
-      <div class="photo-split why">
-      <img src="/images/photos/team-review.jpg" srcset="/images/photos/team-review-750.jpg 750w, /images/photos/team-review.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Three professionals reviewing a document on a clipboard" class="photo" width="1200" height="900" loading="lazy" />
-      <div class="grid">
+      <h2 id="tools-heading">Free career tools</h2>
+      <div class="grid tools-grid">
         <div class="card">
           <div class="bar"></div>
           <h3>Career app</h3>
@@ -65,7 +63,6 @@ import { site } from '../site.config';
           <p>For doctors, nurses, pharmacists, engineers and teachers: work you can start without a licence while you get one.</p>
           <a class="more" href={site.workWhileYouQualify}>See start-now roles →</a>
         </div>
-      </div>
       </div>
     </div>
   </section>
@@ -97,15 +94,53 @@ import { site } from '../site.config';
   </section>
 </Base>
 <style>
-  .hero { padding: 88px 0 72px; }
-  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-  .journey-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+  .home-hero { padding: 0; }
+  .home-hero::before, .home-hero::after { display: none; }
+  .hero-grid {
+    max-width: 1440px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .hero-grid > div {
+    padding: clamp(44px, 5vw, 84px) clamp(24px, 4.5vw, 72px);
+    align-self: center;
+  }
+  .home-hero h1 { font-size: clamp(2.5rem, 4.55vw, 4.25rem); line-height: 1.06; letter-spacing: -0.035em; max-width: 16ch; }
+  .home-hero h1::after { display: none; }
+  .home-hero .lead { max-width: 42ch; line-height: 1.5; }
+  .home-hero .hero-photo { width: 100%; height: 100%; aspect-ratio: auto; min-height: 360px; object-fit: cover; object-position: center 20%; border-radius: 0; box-shadow: none; }
+  .home-hero .actions { gap: 16px; align-items: center; }
+  .home-hero .btn.ghost { border: 0; padding-inline: 4px; border-radius: 0; text-decoration: underline; text-underline-offset: 5px; }
+  .home-hero .btn.ghost:hover { background: transparent; color: var(--gold); }
+  .home-journey, .home-tools { background: #faf9f6; padding: 52px 0; }
+  .home-tools { padding-top: 0; padding-bottom: 64px; }
+  .home-journey .wrap, .home-tools .wrap { max-width: 1280px; padding-inline: clamp(20px, 4vw, 48px); }
+  .home-journey h2, .home-tools h2 { font-size: clamp(1.8rem, 3.2vw, 2.75rem); letter-spacing: -.02em; margin-bottom: 24px; }
+  .home-journey h2::after, .home-tools h2::after { display: none !important; }
+  .journey-grid, .tools-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .home-journey .card, .home-tools .card {
+    border: 1px solid #d9e2dd; border-radius: 12px; padding: 22px 20px;
+    box-shadow: none; transition: border-color .15s, background-color .15s;
+  }
+  .home-journey .card { position: relative; border-top: 3px solid var(--green-dark); }
+  .home-tools .card { border-top: 3px solid var(--gold); }
+  .home-journey .card:hover, .home-tools .card:hover { transform: none; box-shadow: none; border-color: var(--green-dark); }
+  .home-journey .card h3, .home-tools .card h3 { font-size: 1.2rem; }
+  .home-journey .card p, .home-tools .card p { font-size: .98rem; line-height: 1.55; }
+  .home-journey .more, .home-tools .more { color: var(--green-dark); font-size: .94rem; line-height: 1.4; min-height: 44px; }
   .fields { max-width: 760px; }
-  .why { align-items: start; }
-  .why .grid { grid-template-columns: repeat(2, 1fr); }
-  @media (max-width: 560px) { .why .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 1050px) { .journey-grid, .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 760px) {
-    .hero { padding: 48px 0; }
-    .hero-grid { grid-template-columns: 1fr; }
+    .hero-grid { grid-template-columns: minmax(0, 1fr); }
+    .hero-grid > div { padding: 40px 24px; }
+    .home-hero .hero-photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; max-height: 400px; }
+    .home-journey, .home-tools { padding: 36px 0; }
+    .home-tools { padding-top: 0; }
+  }
+  @media (max-width: 520px) {
+    .journey-grid, .tools-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .home-hero .actions { align-items: flex-start; flex-direction: column; gap: 8px; }
   }
 </style>
