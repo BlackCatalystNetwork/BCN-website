@@ -114,7 +114,7 @@ main .section h2:not(.prose h2):not(.card h2)::after { content: ''; display: blo
   /* The coloured top edge is drawn inside the card (design check, 2026-12-12), so it stays an even 5px band
      that follows the rounded corners instead of a thick border that tapers into them */
   --edge: var(--green);
-  box-shadow: inset 0 5px 0 var(--edge), 0 2px 0 rgba(3, 39, 66, 0.04), 0 10px 30px rgba(3, 39, 66, 0.08);
+  box-shadow: inset 0 5px 0 var(--edge), 0 2px 0 rgba(0, 0, 0, 0.04), 0 10px 30px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s, box-shadow 0.2s;
   border-radius: var(--radius);
   padding: 33px 28px 28px;
@@ -125,7 +125,7 @@ main .section h2:not(.prose h2):not(.card h2)::after { content: ''; display: blo
 .card:nth-child(4n+2) { --edge: var(--gold); }
 .card:nth-child(4n+3) { --edge: var(--blue); }
 .card:nth-child(4n+4) { --edge: var(--brown); }
-.card:hover { transform: translateY(-4px); box-shadow: inset 0 5px 0 var(--edge), 0 16px 40px rgba(3, 39, 66, 0.14); }
+.card:hover { transform: translateY(-4px); box-shadow: inset 0 5px 0 var(--edge), 0 16px 40px rgba(0, 0, 0, 0.14); }
 .card p { color: var(--muted); }
 .card .btn, .card .more { margin-top: auto; align-self: flex-start; }
 .card .more { font-weight: 600; text-decoration: none; display: inline-block; padding: 10px 0; }
