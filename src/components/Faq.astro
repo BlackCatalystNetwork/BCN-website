@@ -16,7 +16,7 @@ const { title, faq } = Astro.props;
 <script type="application/ld+json" set:html={ldJson(faqSchema(faq))} />
 
 <style>
-  .faq { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+  .faq { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
   .faq details { padding: 0 20px; border-top: 1px solid var(--line); }
   .faq details:first-child { border-top: 0; }
   .faq summary { list-style: none; cursor: pointer; padding: 16px 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
