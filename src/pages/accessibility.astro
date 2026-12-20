@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config';
+---
+<Base title="Accessibility" description="BCN display preferences, accessibility features and how to report a barrier on our website or career app.">
+  <section class="section">
+    <div class="wrap prose">
+      <h1>Accessibility at BCN</h1>
+      <p>Black Catalyst Network wants its website and career app to be usable by people with different access needs. We are working toward the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA. We have not completed a full independent accessibility audit and do not claim conformance.</p>
+      <h2>Display preferences</h2>
+      <p>Both the website and career app offer light and dark appearance, larger text, higher contrast and reduced motion. You can select your preferred appearance, or follow your device's theme. Your device's reduced-motion preference is always respected.</p>
+      <p><a href="#display-preferences" data-open-display>Change display preferences on this website</a>. In the <a href={site.careerApp}>career app</a>, you can find the same controls in the footer. Preferences are saved separately in your browser for each site.</p>
+      <h2>Other accessibility features</h2>
+      <ul>
+        <li>Keyboard navigation and visible focus indicators.</li>
+        <li>Skip links to the main content.</li>
+        <li>Form labels and alternative text for meaningful images.</li>
+        <li>Responsive layouts for smaller screens and browser zoom.</li>
+      </ul>
+      <h2>Report an accessibility barrier</h2>
+      <p>If you cannot use a page, tool, or part of the career app, contact the BCN team. Tell us which page or feature you were using, what happened, and your preferred way to receive help. You do not need to disclose your disability or send personal account information.</p>
+      <p><a class="btn" href="mailto:info@blackcatalystnetwork.ca?subject=Accessibility%20feedback">Email accessibility feedback</a></p>
+      <p>We welcome suggestions and requests for an alternative format.</p>
+    </div>
+  </section>
+</Base>

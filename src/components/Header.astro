@@ -6,7 +6,7 @@ const inGroup = (l: (typeof nav)[number]) => 'children' in l && l.children.some(
 ---
 <header class="header">
   <div class="wrap bar-row">
-    <a href="/" class="logo"><img src="/images/logo-header.webp" alt="Black Catalyst Network" width="162" height="80" /></a>
+    <a href="/" class="logo"><img class="logo-light" src="/images/logo-header.webp" alt="Black Catalyst Network" width="162" height="80" /><img class="logo-dark" src="/images/logo-white.png" alt="Black Catalyst Network" width="162" height="80" /></a>
     <nav class="links" aria-label="Main">
       {nav.map((l) => 'children' in l ? (
         <details class="drop">
@@ -14,6 +14,7 @@ const inGroup = (l: (typeof nav)[number]) => 'children' in l && l.children.some(
           <div class="drop-menu">{l.children.map((c) => <a href={c.href}>{c.label}</a>)}</div>
         </details>
       ) : <a href={l.href} aria-current={current(l.href) ? 'page' : undefined}>{l.label}</a>)}
+      <a href="#display-preferences" data-open-display aria-label="Display preferences">Display</a>
       <a class="btn" href={site.careerApp}>Career app</a>
     </nav>
     <details class="mobile">
@@ -22,7 +23,8 @@ const inGroup = (l: (typeof nav)[number]) => 'children' in l && l.children.some(
         {nav.map((l) => 'children' in l ? (
           <div class="group"><span>{l.label}</span>{l.children.map((c) => <a href={c.href}>{c.label}</a>)}</div>
         ) : <a href={l.href} aria-current={current(l.href) ? 'page' : undefined}>{l.label}</a>)}
-        <a class="btn" href={site.careerApp}>Career app</a>
+        <a href="#display-preferences" data-open-display>Display</a>
+      <a class="btn" href={site.careerApp}>Career app</a>
       </nav>
     </details>
   </div>
@@ -30,11 +32,14 @@ const inGroup = (l: (typeof nav)[number]) => 'children' in l && l.children.some(
 <script is:inline src="/js/menu.js" defer></script>
 
 <style>
-  .header { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 5; }
+  .header { border-bottom: 1px solid var(--line); background: var(--surface); position: sticky; top: 0; z-index: 5; }
   /* Brand stripe under the menu (Banks, 2026-12-05): green, gold, blue, brown. Same in the career app. */
-  .header::after { content: ''; position: absolute; left: 0; right: 0; bottom: -5px; height: 5px; background: linear-gradient(90deg, var(--green) 0 25%, var(--gold) 25% 50%, var(--blue) 50% 75%, var(--brown) 75% 100%); }
+  .header::after { content: ''; position: absolute; left: 0; right: 0; bottom: -5px; height: 5px; background: linear-gradient(90deg, var(--green) 0 25%, var(--gold) 25% 50%, #0579ac 50% 75%, var(--brown) 75% 100%); }
   .bar-row { display: flex; align-items: center; justify-content: space-between; height: 76px; }
   .logo img { display: block; height: 48px; width: auto; }
+  .logo .logo-dark { display: none; }
+  :global(html.dark) .logo .logo-light { display: none; }
+  :global(html.dark) .logo .logo-dark { display: block; }
   .links { display: flex; align-items: center; gap: 24px; }
   .links a:not(.btn), .mobile nav a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 500; }
   .links a[aria-current], .mobile a[aria-current] { color: var(--green-dark); box-shadow: inset 0 -2px 0 var(--green-dark); }
@@ -45,22 +50,22 @@ const inGroup = (l: (typeof nav)[number]) => 'children' in l && l.children.some(
   .drop summary::after { content: ''; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
   .drop[open] summary::after { transform: translateY(1px) rotate(-135deg); }
   .drop summary.on { color: var(--green-dark); box-shadow: inset 0 -2px 0 var(--green-dark); }
-  .drop-menu { position: absolute; top: calc(100% + 14px); left: -16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(3, 39, 66, 0.12); padding: 8px; min-width: 180px; display: flex; flex-direction: column; }
+  .drop-menu { position: absolute; top: calc(100% + 14px); left: -16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 8px; min-width: 180px; display: flex; flex-direction: column; }
   .drop-menu a { color: var(--ink); text-decoration: none; font-weight: 500; padding: 10px 12px; border-radius: 8px; }
   .drop-menu a:hover { background: var(--soft); color: var(--green-dark); }
   .mobile { display: none; }
-  @media (max-width: 920px) {
+  @media (max-width: 1200px) {
     .links { display: none; }
     .mobile { display: block; }
     .mobile summary { list-style: none; cursor: pointer; padding: 10px; min-height: 44px; min-width: 44px; display: grid; gap: 5px; align-content: center; justify-items: center; }
     .mobile summary::-webkit-details-marker { display: none; }
-    .mobile summary span { display: block; width: 24px; height: 2px; background: var(--navy); }
-    .mobile summary .close { display: none; color: var(--navy); }
+    .mobile summary span { display: block; width: 24px; height: 2px; background: var(--ink); }
+    .mobile summary .close { display: none; color: var(--ink); }
     .mobile[open] summary span { display: none; }
     .mobile[open] summary .close { display: block; }
     .mobile nav {
-      position: absolute; left: 0; right: 0; top: 76px; background: #fff;
-      border-bottom: 1px solid var(--line); padding: 12px 20px 24px;
+      position: absolute; left: 0; right: 0; top: 76px; background: var(--surface);
+      border-bottom: 1px solid var(--line); padding: 12px 20px 24px; max-height: calc(100dvh - 76px); overflow-y: auto;
       display: flex; flex-direction: column; gap: 4px;
     }
     .mobile nav a:not(.btn) { padding: 10px 0; }

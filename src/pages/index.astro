@@ -114,18 +114,18 @@ import { site } from '../site.config';
   .home-hero .actions { gap: 16px; align-items: center; }
   .home-hero .btn.ghost { border: 0; padding-inline: 4px; border-radius: 0; text-decoration: underline; text-underline-offset: 5px; }
   .home-hero .btn.ghost:hover { background: transparent; color: var(--gold); }
-  .home-journey, .home-tools { background: #faf9f6; padding: 52px 0; }
+  .home-journey, .home-tools { background: var(--warm); padding: 52px 0; }
   .home-tools { padding-top: 0; padding-bottom: 64px; }
   .home-journey .wrap, .home-tools .wrap { max-width: 1280px; padding-inline: clamp(20px, 4vw, 48px); }
   .home-journey h2, .home-tools h2 { font-size: clamp(1.8rem, 3.2vw, 2.75rem); letter-spacing: -.02em; margin-bottom: 24px; }
   .home-journey h2::after, .home-tools h2::after { display: none !important; }
   .journey-grid, .tools-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .home-journey .card, .home-tools .card {
-    border: 1px solid #d9e2dd; border-radius: 12px; padding: 22px 20px;
+    border: 1px solid var(--line); border-radius: 12px; padding: 22px 20px;
     box-shadow: none; transition: border-color .15s, background-color .15s;
   }
-  .home-journey .card { position: relative; border-top: 3px solid var(--green-dark); }
-  .home-tools .card { border-top: 3px solid var(--gold); }
+  .home-journey .card { position: relative; box-shadow: inset 0 3px 0 var(--green-dark); }
+  .home-tools .card { box-shadow: inset 0 3px 0 var(--gold); }
   .home-journey .card:hover, .home-tools .card:hover { transform: none; box-shadow: none; border-color: var(--green-dark); }
   .home-journey .card h3, .home-tools .card h3 { font-size: 1.2rem; }
   .home-journey .card p, .home-tools .card p { font-size: .98rem; line-height: 1.55; }

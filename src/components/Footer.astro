@@ -40,12 +40,43 @@ const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Faceboo
       {site.supportUrl && <a href={site.supportUrl}>Support BCN</a>}
     </div>
   </div>
+  <div class="wrap">
+<details id="display-preferences" class="display-preferences">
+  <summary>Display preferences</summary>
+  <div class="display-panel">
+    <fieldset data-display-fields disabled>
+      <legend>Personalize your display</legend>
+      <div class="display-options">
+        <label>Appearance
+          <select data-display-field="theme">
+            <option value="system">Match device settings</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+        <label>Text size
+          <select data-display-field="text">
+            <option value="standard">Standard</option>
+            <option value="large">Large</option>
+            <option value="extra">Extra large</option>
+          </select>
+        </label>
+      </div>
+      <label class="display-check"><input type="checkbox" data-display-field="contrast"> High contrast</label>
+      <label class="display-check"><input type="checkbox" data-display-field="motion"> Reduce motion</label>
+      <button type="button" data-display-reset>Reset preferences</button>
+    </fieldset>
+    <p>Your choices are saved in this browser for this site. Device reduced-motion settings are always respected.</p>
+    <noscript><p>Enable JavaScript to change display preferences. You can still use your browser and device accessibility settings.</p></noscript>
+  </div>
+</details>
+  </div>
   <div class="wrap land">
     {site.landAcknowledgement.map((line) => <p>{line}</p>)}
   </div>
   <div class="wrap legal">
     <span>© {new Date().getFullYear()} Black Catalyst Network Inc. · Built by <a href={site.founderPortfolio}>Adebanke "Banks" Falade</a></span>
-    <nav aria-label="Legal"><a href="/privacy/">Website privacy</a><a href={`${site.careerApp}/privacy/`}>App privacy</a><a href={`${site.careerApp}/terms/`}>App terms</a></nav>
+    <nav aria-label="Legal"><a href="/accessibility/">Accessibility</a><a href="/privacy/">Website privacy</a><a href={`${site.careerApp}/privacy/`}>App privacy</a><a href={`${site.careerApp}/terms/`}>App terms</a></nav>
   </div>
 </footer>
 
