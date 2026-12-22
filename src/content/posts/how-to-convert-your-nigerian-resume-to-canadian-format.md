@@ -2,6 +2,7 @@
 title: How to convert your international resume to Canadian format
 description: What to remove, how to cut the length, how to translate your experience and how to format for applicant tracking systems.
 date: 2026-08-01
+updatedDate: 2026-12-22
 topic: Job search foundations
 image: /images/uploads/guide-how-to-convert-your-nigerian-resume-to-canadian-format.jpg
 imageAlt: 'A professional in a suit reviewing papers at a desk'
@@ -24,7 +25,7 @@ faq:
   - q: 'How do I format a resume for applicant tracking systems (ATS)?'
     a: 'Use one column, standard headings such as Work experience, Skills and Education, and a common font. Avoid tables, text boxes, icons and contact details in the page header, and send a Word file or a text-based PDF.'
 ---
-A four-page CV with a photo, your date of birth, marital status and a list of referees is normal in Nigeria. In Canada, the same document tells a recruiter you don’t know the market yet. Canadian employers and applicant tracking systems (ATS) expect one or two pages, focused on results, with job titles they recognise and a simple layout the software can read.
+Resume conventions differ between countries. In Canada, a concise, results-focused resume with a simple layout is a useful default for most professional roles. Avoid personal details such as photos, date of birth and marital status. Academic and some specialised roles may require a longer CV.
 
 Resume formatting is the single most discussed topic in our community. Not because people write bad CVs — most of our members have strong, well-organised documents that worked perfectly well at home. The problem is that a Canadian recruiter reads a resume differently than a Nigerian one, and a document that signals “thorough and credentialed” in Lagos can signal “doesn’t know the market” in Calgary.
 
@@ -127,7 +128,7 @@ Small things, quickly done:
 - LinkedIn URL, customised and current
 
 ## Say something about work authorization
-Canadian employers frequently discard international-looking resumes because they assume sponsorship is required, and most small and mid-size employers won’t sponsor.
+If your availability or location could be unclear to a hiring manager, you can state your current work authorisation accurately. You do not need to disclose more personal information than is relevant to the application.
 
 If you have status, remove the doubt in one line in your summary:
 
@@ -138,9 +139,11 @@ Or: *Open work permit valid to March 2028.*
 If you don’t have status yet, don’t claim otherwise. Be accurate about where you are in the process.
 
 ## A note on credential assessment
-Whether you need a WES or other credential evaluation depends entirely on your sector. Regulated professions — engineering, nursing, accounting, teaching — generally do. Many roles in tech, marketing, customer success, and operations do not, and paying for an assessment nobody asked for is a common and expensive mistake.
+Credential recognition depends on the role, province and regulator. A general WES evaluation is not a substitute for professional registration, and some regulators use their own process. For unregulated roles, employers decide which qualifications they require. Check the [Government of Canada foreign credential recognition tool](https://www.on.jobbank.gc.ca/widget/) and your target job postings before paying for an assessment.
 
 Check the specific requirements for your target roles before spending the money. If you’ve already had an assessment done, list it under Education.
+
+Before sending your resume, copy its text into a plain-text editor to check that headings, dates and bullet order survive. Confirm every translated job title is defensible alongside the original title and every result can be explained in an interview. Save a master resume and a tailored copy for each role. Follow the employer's requested file format; a readable PDF or DOCX is usually a better starting point than a heavily designed graphic.
 
 ## Next steps
 - Start from our free [ATS-friendly resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/), which already follows the formatting rules above.

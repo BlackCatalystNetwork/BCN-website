@@ -2,6 +2,7 @@
 title: 'How to read a Canadian job offer: pay, bonus and RRSPs'
 description: 'What base pay, bonuses, raises, pensions and RRSP matches mean in a Canadian job offer, and the questions newcomers should ask before signing.'
 date: 2026-11-19
+updatedDate: 2026-12-22
 topic: Job search foundations
 image: /images/uploads/guide-how-to-read-a-canadian-job-offer.jpg
 imageAlt: 'Two colleagues going over documents at a desk'
@@ -16,7 +17,7 @@ faq:
   - q: What is a DCPP in Canada?
     a: A defined contribution pension plan (DCPP) is a workplace pension where you and your employer each put in a set amount, often a percentage of your pay. The money is invested in your name and is locked in for retirement, so you can't spend it early.
   - q: Is a DCPP better than a group RRSP?
-    a: Not always, but it usually protects your savings better. A DCPP is locked in for retirement and, in Alberta and Ontario, is yours from your first day in the plan. A group RRSP is more flexible, but the employer's share is taxed as income and the plan can set rules on when you keep it. What matters most is how much the employer puts in.
+    a: Neither is always better. A DCPP is generally locked in for retirement, while a group RRSP may allow more flexible access. Compare contributions, investment fees, vesting, tax treatment and the plan terms.
   - q: Are bonuses guaranteed in Canada?
     a: Usually not. Most bonuses depend on how you and the company perform, so read the offer for the words "target" or "eligible" and ask how much the bonus actually paid out in recent years.
   - q: Are public sector benefits different in Canada?
@@ -63,7 +64,7 @@ A merit increase is a raise based on your performance, usually decided at a year
 > - Log base pay, bonus targets and benefit start dates for every offer in BCN’s free [job tracker (Excel)](/downloads/BCN-job-tracker-template.xlsx).
 
 ## 4. Pension plans and RRSP matches
-This is where offers differ the most, and where the words are the most confusing. Everyone who works in Canada pays into the **Canada Pension Plan (CPP)**, so you'll get a government pension either way. A workplace plan is extra, on top of CPP.
+This is where offers differ the most, and where the words are the most confusing. Most eligible workers contribute to the **Canada Pension Plan (CPP)**, or the Quebec Pension Plan (QPP) in Quebec. Eligibility and eventual benefits depend on the applicable rules and contributions. See [Canada's CPP contribution guidance](https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html). A workplace plan is separate.
 
 There are three common kinds:
 
@@ -72,7 +73,7 @@ There are three common kinds:
 - In **Alberta and Ontario**, pension money is **yours from your first day in the plan** (called immediate vesting). If you leave, you take it with you to another locked-in account.
 - Your final amount depends on how much went in and how the investments did.
 
-**Defined benefit pension plan (DB plan).** The employer promises you a set pension when you retire, usually based on your salary and years of service. The employer carries the investment risk. These are the strongest plans, but outside government, healthcare, education and some large companies, they're now rare.
+**Defined benefit pension plan (DB plan).** The employer promises you a set pension when you retire, usually based on your salary and years of service. The employer carries the investment risk. Compare the actual formula, eligibility, indexing, employee contributions and plan terms rather than assuming one plan type is always better.
 
 **Group RRSP with an employer match.** The employer sets up an RRSP for staff and adds money when you contribute (for example, they match 50% of what you put in, up to 4% of your pay). Group RRSPs often come with a **DPSP** (deferred profit sharing plan) that holds the employer's share.
 - It's **more flexible**: in most plans you can withdraw your own money, though you pay tax when you do.
@@ -86,9 +87,9 @@ There are three common kinds:
 
 If you're not sure which kind you're being offered, ask: "Is this a pension plan or a group RRSP, and is it locked in?"
 
-**Which is better?** A DCPP usually protects your savings better, which is why the post called it a sign of a good employer. But **how much the employer puts in matters more than the name of the plan.** A group RRSP with a 6% match beats a DCPP with a 2% one. Always ask for the employer's percentage, then compare.
+**Which is better?** A DCPP is designed for retirement, whereas group RRSPs may be more flexible. **Compare the actual plan terms and how much the employer contributes.** A higher employer contribution may be valuable, but compare vesting, investment fees, tax treatment, withdrawal rules and the plan's benefits alongside the contribution. Ask for the plan booklet before deciding.
 
-**One more thing:** whatever your employer puts into a pension or DPSP lowers the amount you can put into your own RRSP the next year. That's normal, and it shows up on your notice of assessment from the CRA.
+**One more thing:** participation in a registered pension plan or DPSP can reduce future RRSP contribution room through a pension adjustment. Group RRSP contributions use available RRSP room. Employer RRSP contributions are generally a taxable benefit; check [CRA's guidance](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html) and your own notice of assessment.
 
 **Green flag:** a pension or RRSP match with a clear employer percentage you can join soon after you start.
 
@@ -124,6 +125,10 @@ If the offer is from the federal or provincial government, a city, a school boar
 | Pension (DCPP or DB) | Locked-in retirement savings | Yes, once you join | What does the employer put in, and when can I join? |
 | Group RRSP match | Flexible retirement savings | Yes, if you contribute | What's the match, and when do I keep it? |
 | Health and dental | Drug, dental and eye coverage | Yes, once it starts | Is there a waiting period, and is my family covered? |
+
+## Compare the whole offer
+
+For each offer, list guaranteed annual pay separately from estimated bonus and the employer's retirement contribution. Then identify commuting and childcare costs, employee benefit premiums, vacation, work schedule and eligibility dates. A target bonus is not guaranteed income. If you need to compare a contract hourly rate with a salary, use realistic paid working hours and allow for unpaid time. Review applicable employment standards, including [federal labour standards](https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards.html) for federally regulated workplaces; most others follow provincial or territorial rules. Ask the employer to confirm anything unclear in writing, and obtain qualified advice for contract or pension terms you don't understand.
 
 ## 8. Questions to ask before you sign
 You can ask these by email after you get the offer. Asking polite questions about an offer is normal in Canada.

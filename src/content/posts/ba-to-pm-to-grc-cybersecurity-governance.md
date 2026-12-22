@@ -2,6 +2,7 @@
 title: 'From BA and PM to cybersecurity governance (GRC) in Canada'
 description: 'A business analyst turned project manager on moving into GRC in Canada: the skills and certifications that carried over, what got him hired, his first 90 days.'
 date: 2026-11-22
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-ba-to-pm-to-grc-cybersecurity-governance.jpg
 imageAlt: 'Three professionals talking through a printed plan at a table'
@@ -12,7 +13,7 @@ faq:
   - q: Can a business analyst or project manager move into GRC?
     a: Yes. Analysis, risk management, stakeholder management and moving a business to a future state all carry straight over to governance, risk and compliance. You still need to learn the security concepts and frameworks such as ISO 27001, SOC 2 and NIST.
   - q: Do I need a technical background to work in GRC?
-    a: No. GRC is the least technical part of cybersecurity and sits close to the business side. You do need to understand how security controls work, so the assessments you run make sense.
+    a: Not necessarily. Some GRC roles focus on business risk and controls, while others require substantial technical experience. Understand the controls you assess and check the requirements for your target role.
   - q: Which certification should I get first for GRC?
     a: ISC2 Certified in Cybersecurity (CC) is a good starting point, and it is sometimes offered free. If you have to pay for one, CompTIA Security+ is a solid first choice. After that, ISO 27001 Foundation is the most GRC-specific.
   - q: How do I get GRC experience without a GRC job?
@@ -130,3 +131,5 @@ Work as we know it is going to change. I think we're entering an era of fraction
 - **Tell it as one story.** Don't present your past roles as unrelated jobs. Show how each one built toward GRC.
 
 My path wasn't a straight line, but every step built on the last. So if you're a BA or PM on the fence, there's no need to be. Your skill set is an asset in GRC.
+
+**BCN practice exercise:** Build a one-page access review for a fictional company: list five system accounts and their purposes, identify excessive access, name the people responsible for approval and describe what evidence would show that access was removed. Use made-up names and accounts. Don't audit a real employer without permission. For the AI-specific version, see [moving into AI governance in Canada](/resources/move-into-ai-governance-in-canada/), including free risk and AI safety courses.

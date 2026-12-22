@@ -2,6 +2,7 @@
 title: 'Bilingual jobs in Canada: French interview and Ontario tips'
 description: 'How Canadian French differs from classroom French, how bilingual interviews test you, and how to apply for Ontario''s many bilingual roles from another province.'
 date: 2026-10-25
+updatedDate: 2026-12-22
 topic: Job search foundations
 image: /images/uploads/guide-bilingual-jobs-in-canada-french.jpg
 imageAlt: 'A professional talking on the phone at work'
@@ -62,6 +63,8 @@ If you live elsewhere, for example in Alberta, and want Ontario's bilingual jobs
 - **Get the offer before you sign a lease.** Moving without one can drain your savings quickly. Apply first and see how the market responds.
 - **Be clear about your location.** Some employers and applicant tracking systems screen for local candidates. If you really are moving, say so on your resume: "Relocating to Ottawa, ON, January 2027." Never list an address you don't have. Our guide to [converting your resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/) covers the rest.
 - **Have your answer ready.** If an interviewer asks where you are, explain your relocation plan and when you can start.
+
+Try a role-specific practice interview before spending money on further training. In customer support, explain a billing issue and a resolution in both languages; in privacy or compliance, summarise a policy change and answer a follow-up question. Record yourself, check clarity and terminology, and practise switching languages without relying on a memorised script. Confirm the employer's required language level and whether it uses a formal assessment.
 
 ## 5. Pair your French with in-demand skills
 Language opens the door. Technical skills get you the job. Governance, risk and privacy are strong areas in Ontario's public sector.

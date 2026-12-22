@@ -2,6 +2,7 @@
 title: "AI skills for marketers in Canada: 11 practical projects"
 description: 'Eleven practical AI projects for marketers, five of them with no ad budget, plus the Canadian rules and a free Excel template.'
 date: 2026-11-08
+updatedDate: 2026-12-22
 topic: AI and future skills
 image: /images/uploads/guide-ai-skills-for-marketers-in-canada.jpg
 imageAlt: 'Colleagues working on laptops around a shared table'
@@ -50,7 +51,7 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 
 ### 1. Customer research from reviews
 - **Learn:** how to collect public reviews within each site's rules, sort them into themes with AI, and check the AI's sorting yourself.
-- **Practise:** use our free [review analysis template (Excel)](/downloads/BCN-review-analysis-template.xlsx). Collect a few hundred public reviews of one product and two or three competitors, tag each as a complaint or a reason to buy, and let the template count the themes. Then write 20 ad opening lines in the customers' own words.
+- **Practise:** use our free [review analysis template (Excel)](/downloads/BCN-review-analysis-template.xlsx). Collect a few hundred public reviews of one product and two or three competitors, tag each as a complaint or a reason to buy, and let the template count the themes. Then draft 20 ad openings based on the themes, without reproducing identifiable customer quotes or presenting invented testimonials as real.
 
   A preview of the sample reviews in the template (it adds a Themes sheet that counts them, and a sheet for ad opening lines):
 
@@ -123,6 +124,8 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 - **Practise:** on a test account or made-up data, build an agent that checks campaign results every day, flags ads that cost far more than your target, and drafts, but does not make, the changes it recommends.
 - **Why:** more and more ad accounts use automation, and agents given the same rules and data tend to perform alike. What sets one apart is better inputs, the customer insight, clean data and honest measurement that projects 1 to 10 build.
 
+Before running a real campaign, check the [CRTC's anti-spam requirements](https://crtc.gc.ca/eng/internet/anti/reg.htm), [Competition Bureau guidance on misleading claims](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/false-or-misleading-representations) and the [Canadian privacy regulators' generative AI principles](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/). Use the rules applicable to your campaign and audience.
+
 ## What the tools can't do for you
 - **AI amplifies your judgement, good or bad.** It will scale a weak idea as quickly as a strong one. Customer understanding and taste are still yours to bring.
 - **Messy data gives confident wrong answers.** Clean and check it first.
@@ -132,6 +135,8 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 
 ## Show your work
 Pick two or three projects that fit the jobs you want. Write each one up on one page: the problem, what you did, the tools, the result and what you learned. Put real numbers you can back up on your resume, for example "Built a weekly report that saved the team [X] hours a week." Share the write-ups on LinkedIn, and walk through one in interviews.
+
+For each automation project, keep the original manual workflow and compare it against the AI-assisted version using the same sample inputs. Record time spent including review and corrections, source accuracy, errors and whether a person approved the final output. Use synthetic or permissioned data, and keep unfinished experiments labelled as such. A time-saving claim should reflect measured work, not the tool's estimated savings.
 
 ## Job titles to search
 - Marketing operations specialist

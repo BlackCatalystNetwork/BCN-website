@@ -3,6 +3,7 @@ title: How to get into clinical research in Canada with a life sciences degree
 seoTitle: 'How to get into clinical research in Canada'
 description: 'Explore clinical research careers in Canada with international life sciences qualifications: relevant training, job titles, employers and resume advice.'
 date: 2026-12-15
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-how-to-get-into-clinical-research-in-canada.jpg
 imageAlt: 'A woman in a lab coat and face mask looks through a microscope'
@@ -143,6 +144,8 @@ These are examples to investigate in your own experience, not competencies autom
 For instance, if you previously maintained laboratory records, explain what records you maintained, how you checked their accuracy and how they were used. Do not describe that experience as clinical trial coordination unless you actually coordinated trials.
 
 Tailor your resume to each role. BCN's [free Canadian resume checker](https://careers.blackcatalystnetwork.ca/careers/resume-check/) can help you review its structure. You can also read our [guide to converting a Nigerian resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/).
+
+**BCN practice exercise:** Build a fictional study coordination checklist with visit scheduling, document version control, a training log and a process for escalating missing information. Use invented participant identifiers and no real patient records. In an interview, explain how your experience in laboratory documentation or quality systems would help maintain accurate records. A sample demonstrates organisational skills, not independent authority to conduct clinical trials.
 
 ## What the interviewee wishes they knew earlier
 

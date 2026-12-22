@@ -2,6 +2,7 @@
 title: 'Causal modelling in Canada: data science skills in demand'
 description: 'A senior data scientist on why causal modelling and experiments are still in demand in product and marketing roles, and how to learn them.'
 date: 2026-12-01
+updatedDate: 2026-12-22
 topic: AI and future skills
 image: /images/uploads/guide-causal-modelling-for-data-scientists-in-canada.jpg
 imageAlt: 'A team in a meeting going over printed charts and a laptop dashboard'
@@ -94,6 +95,8 @@ Write it up like a one-page memo to a vice-president, not a Kaggle notebook.
 > - Moving from science into commercial analytics? Read [from soil technician in Nigeria to pricing analyst in Canada](/resources/soil-technician-to-pricing-analyst-in-canada/).
 > - Working with growth and marketing teams? Read [AI skills for marketers in Canada](/resources/ai-skills-for-marketers-in-canada/).
 > - Check [What’s my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) or match your skills in the free [BCN career app](https://careers.blackcatalystnetwork.ca).
+
+**BCN portfolio check:** For an experiment, specify the hypothesis, unit of assignment, primary outcome and decision criteria before analysing results. Show uncertainty and explain possible bias or data limitations. If you only have observational data, describe the assumptions needed for a causal interpretation and avoid claiming that an association proves causation. A short reproducible notebook and a plain-language decision memo are useful together.
 
 ## How interviews test it
 

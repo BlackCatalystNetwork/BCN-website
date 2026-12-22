@@ -25,7 +25,7 @@ faq:
 ---
 *Rules in this area change quickly. This guide reflects what applies in Canada as of December 2026, so check the official sources before you rely on any of it.*
 
-You don't need a computer science degree or a coding background to work in AI governance. You need to understand risk, policy and accountability. Canada has had no federal AI act since the Artificial Intelligence and Data Act, part of Bill C-27, died in January 2025. But privacy laws such as PIPEDA and Quebec's Law 25, and sector rules such as OSFI's Guideline E-23 for banks and insurers, already apply, and employers need people who can turn them into everyday checks.
+You don't need a computer science degree or a coding background to work in AI governance. You need to understand risk, policy and accountability. Canada's proposed Artificial Intelligence and Data Act, part of Bill C-27, did not become law. But privacy laws such as PIPEDA and Quebec's Law 25, and sector rules such as OSFI's Guideline E-23 for banks and insurers, already apply, and employers need people who can turn them into everyday checks.
 
 AI governance is the work of making sure an organisation uses AI safely, fairly and within the law. Someone has to know which AI tools the organisation uses, what could go wrong with each one, who signed off, and what evidence proves the checks were done.
 
@@ -72,13 +72,29 @@ From customer-facing roles the move is often two steps: first into work close to
 
 This holds early in your career too. An internship or first job in risk, audit or compliance already gives you the habits AI risk work needs.
 
+## Start with the work you already do
+
+If you're in compliance, look at one existing control and ask what changes when AI is involved. You don't need to wait for an AI job title. Start with a use case you are authorised to review, or practise with a fictional company.
+
+| What you do now | What changes when AI is involved | Evidence to produce |
+|---|---|---|
+| Monitor compliance | Find use of AI outside approved tools and accounts | AI inventory and review log |
+| Test controls | Check whether the approved data and human review rules work in practice | Control test with expected and actual results |
+| Review vendors | Ask how a tool stores inputs, shares data and changes its models | Vendor review and decision record |
+| Handle complaints | Determine how an AI result was produced and who can correct it | Incident record and escalation path |
+| Train employees | Show staff how to use approved AI tools for real tasks without exposing sensitive data | One-page guide and a short practice session |
+
+For example, consider a team using a public chatbot to summarise customer emails. The business need is real, but the team may be putting personal information into an unapproved service. Identify the information involved, find out which tools the organisation permits, agree on an approved alternative with the relevant teams, and test the control. Record who owns the decision, what remains at risk and when it will be reviewed. The goal is to help the team work safely, not simply ban AI.
+
+Use the [NIST AI Risk Management Framework](https://airc.nist.gov/airmf-resources/airmf/) to organise your review and the [Canadian privacy regulators' generative AI principles](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/) for questions about personal information.
+
 ## What governs AI in Canada right now
 - **No federal AI act.** The proposed Artificial Intelligence and Data Act (AIDA) ended when Parliament was prorogued in January 2025. Canada's national AI strategy, launched in June 2026, is a plan and investment, not a law.
 - **Privacy laws apply.** The federal privacy law (PIPEDA) and provincial laws cover personal information used by AI. Quebec's Law 25 requires organisations to tell people when a decision about them is made only by automated processing.
 - **A new federal privacy bill is coming.** Bill C-36, the Protecting Privacy and Consumer Data Act, was tabled in June 2026 and was still at second reading in December. If it passes, organisations would have to be open about using automated systems to make significant decisions about people, a new Digital Safety and Data Protection Commission would enforce the law, and the most serious offences could bring fines of up to $25 million or 5% of global revenue. Follow it on [LEGISinfo](https://www.parl.ca/legisinfo/en/bill/45-1/C-36).
-- **Banks and insurers:** OSFI's Guideline E-23 on model risk management, which covers AI and machine learning models, takes effect for federally regulated financial institutions on May 1, 2027. Banks are hiring for this now.
-- **Hiring in Ontario:** since January 1, 2026, employers with 25 or more employees must say in public job postings if they use AI to screen, assess or select applicants.
-- **Federal government:** the Treasury Board's Directive on Automated Decision-Making requires an Algorithmic Impact Assessment before a federal institution uses an automated decision system. The assessment tool is public, so you can practise with it. Since November 2025 the government also publishes an AI register: a list of more than 400 AI systems that federal institutions are exploring, building or using, on the Open Government Portal.
+- **Banks and insurers:** OSFI's Guideline E-23 on model risk management, which covers AI and machine learning models, takes effect for federally regulated financial institutions on May 1, 2027. Use the guideline to identify model risk tasks that may appear in banking and insurance job descriptions. See [OSFI's published guideline and effective date](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027).
+- **Hiring in Ontario:** since January 1, 2026, employers with 25 or more employees must disclose AI use for screening, assessment or selection in covered public job postings. See [Ontario's official rules and exceptions](https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job).
+- **Federal government:** the Treasury Board's Directive on Automated Decision-Making requires an Algorithmic Impact Assessment for systems within its scope. See the [government guidance on automated decision-making](https://www.canada.ca/en/government/system/digital-government/guideline-service-digital.html). The assessment tool is public, so you can practise with it. Since November 2025 the government also publishes an AI register: a list of more than 400 AI systems that federal institutions are exploring, building or using, on the Open Government Portal.
 - **Frameworks employers use:** the NIST AI Risk Management Framework (free), ISO/IEC 42001 for AI management systems, and the EU AI Act for Canadian companies that sell into Europe. The EU pushed back its high-risk rules in 2026: most high-risk systems are now covered from December 2, 2027, and AI built into products such as machines or medical devices from August 2, 2028.
 
 > **Want to use AI in your current field instead of switching into governance?**
@@ -99,6 +115,14 @@ This holds early in your career too. An internship or first job in risk, audit o
 
 Certifications can help, but you don't need one to start applying. Many postings list them as preferred, not required.
 
+### Free courses to start with
+
+- [Navigating risk management](https://www.open.edu/openlearncreate/course/view.php?id=15349), The Open University: three hours on organisational generative AI risks, accountability and data protection. Offers a digital badge and statement of participation. The course is UK-based; use Canadian sources for local legal requirements.
+- [Introduction to AI Safety](https://safe.ai/work/intro-to-ai-safety), Center for AI Safety: about four hours covering AI capabilities, broader societal risks and governance. The provider offers a free completion certificate.
+- [Introduction to cyber security: stay safe online](https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/), The Open University: an introductory 24-hour course, with a badge and statement of participation available upon completion.
+
+The first two courses take about seven hours together. Course badges demonstrate learning, not professional certification. Check the providers' current terms before enrolling.
+
 ## Build proof, not just knowledge
 Employers want to see that you can do the work. Start by reading five Canadian AI governance postings and marking the duties you already do, even under a different name. That tells you what your projects need to prove, and gives you the words for your resume.
 
@@ -106,12 +130,18 @@ A few small projects make a strong portfolio:
 
 1. **An AI hiring tool policy and risk register.** Write a one-page policy for a made-up AI tool that screens job applicants: what applicant data it may use, who approves it, and when a person must review its decisions. Then build a risk register with the risk, its impact, likelihood, owner, recommended control and status. Our free [AI risk register template (Excel)](/downloads/BCN-AI-risk-register-template.xlsx) comes with five sample risks to start from, including international resumes being misread, a risk many newcomers know first-hand. If you work in HR, our guide on [moving from HR into AI work](/resources/hr-to-ai-governance-in-canada/) walks through this project step by step.
 2. **An AI inventory** for a made-up company with five AI tools: what each one does, who owns it and what it decides.
-3. **An impact assessment** of a real system. Pick one from the federal AI register on [open.canada.ca](https://open.canada.ca), then answer the Algorithmic Impact Assessment questions about it from what is published. Working on a real system shows more than a made-up one.
+3. **An impact assessment** of a real system. Pick one from the federal AI register on [open.canada.ca](https://open.canada.ca), then answer the Algorithmic Impact Assessment questions about it from what is published. Label your assessment as a portfolio exercise based only on public information. Mark missing evidence as unknown, and do not claim that you audited or evaluated the live system.
 4. **A vendor questionnaire** you would send before buying an AI tool.
 5. **An AI content policy** for a marketing team: what may be made with AI, what must be labelled, and who approves it.
 6. **An AI complaint case:** take a made-up customer complaint about an AI decision and write down the decision, the evidence, who owned it and how it was escalated.
 
 Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring them to interviews: when you're asked about AI risk, walk through one risk from your register, how you rated it and the control you chose.
+
+### Build a risk review of an AI assistant
+
+Choose a public open-source assistant or a simple demonstration you control. Read its documentation and, if you run it, use a local test environment with synthetic data and no real account credentials. Describe its purpose, information inputs, tools and permissions. Check whether its permissions are necessary, whether a person can approve or stop consequential actions, and what happens when it receives untrusted instructions. Record a few safe test cases, expected versus observed results, severity, proposed controls and limitations. Never test a live third-party system without permission.
+
+Publish a short, clearly labelled portfolio review with the version and date, the evidence you collected, and the controls you actually tested. A proposed control is not proof that the system is secure. This is a useful way to demonstrate AI governance beyond course completion.
 
 ## Job titles to search in Canada
 - AI governance analyst or lead
