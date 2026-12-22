@@ -1,13 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site, mailto } from '../site.config';
-import { webinars } from '../webinars';
+import { webinars, upcoming, when } from '../webinars';
 import { latestVideos, CHANNEL_URL } from '../lib/youtube.mjs';
 import { formatDate } from '../posts';
 const recordings = site.webinarPlaylistId ? await latestVideos(15, site.webinarPlaylistId) : [];
 // Link the playlist only when YouTube returned it, so a wrong ID never leaves a broken button.
 const playlistUrl = recordings.length > 0 ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
-const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks sends it from Gmail)
+const signUp = mailto('Webinars');
+const next = upcoming(); // newsletter form removed 2026-11-28 (Banks sends it from Gmail)
 ---
 <Base title="Free Canadian career webinars for newcomers" description="Free live online webinars for Black professionals and skilled newcomers in Canada: resumes, interviews, LinkedIn and careers by sector.">
   <section class="section">
@@ -20,6 +21,36 @@ const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks 
       </div>
     </div>
   </section>
+
+  {next.length > 0 && (
+    <section class="section soft" id="upcoming" data-upcoming>
+      <div class="wrap">
+        <h2>Upcoming webinars</h2>
+        <ol class="events">
+          {next.map((w) => {
+            const t = when(w);
+            return (
+              <li class="card event" data-ends={w.end}>
+                {w.flyer
+                  ? <img class="event-flyer" src={`/images/webinars/${w.flyer}`} alt={`Flyer: ${w.title}, with ${w.speaker}, ${t.day}`} width="640" height="800" loading="lazy" />
+                  : <time class="event-date" datetime={w.start}><span>{t.month}</span>{t.date}</time>}
+                <div class="event-body">
+                  <h3>{w.title}</h3>
+                  <p class="event-speaker">{w.speaker}{w.role && <span>, {w.role.toLowerCase()}</span>}</p>
+                  <p class="event-when">{t.day} · {t.time} · Online</p>
+                  <p>{w.about}</p>
+                  <div class="event-actions">
+                    <a class="btn" href={mailto(`Webinar: ${w.title}`)}>Get the link</a>
+                    <a class="btn ghost" href={`/webinars/calendar/${w.slug}.ics`} download>Add to calendar</a>
+                  </div>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+    </section>
+  )}
 
   <section class="section">
     <div class="wrap">
@@ -65,9 +96,22 @@ const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks 
       <div class="actions"><a class="btn" href={signUp}>Get webinar invites</a></div>
     </div>
   </section>
+  <script is:inline defer src="/js/upcoming.js"></script>
 </Base>
 
 <style>
+  .events { list-style: none; padding: 0; margin: 0; display: grid; gap: 24px; }
+  .event { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
+  .event:has(.event-flyer) { grid-template-columns: 200px 1fr; }
+  .event-date { display: flex; flex-direction: column; align-items: center; justify-content: center; aspect-ratio: 1; border-radius: 12px; background: var(--navy); color: #fff; font-family: var(--heading); font-size: 2.6rem; font-weight: 700; line-height: 1; }
+  .event-date span { color: var(--gold); font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
+  .event-flyer { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  .event-body h3 { margin-top: 0; }
+  .card .event-speaker { color: var(--ink); font-weight: 600; margin-bottom: 4px; }
+  .event-speaker span { font-weight: 400; color: var(--muted); }
+  .event-when { font-size: 0.95rem; margin-bottom: 10px; }
+  .event-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  @media (max-width: 560px) { .event, .event:has(.event-flyer) { grid-template-columns: 1fr; gap: 16px; } .event-date { width: 88px; font-size: 2rem; } }
   .flyers { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; margin-bottom: 32px; }
   .flyers figure { margin: 0; }
   .flyers img { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 12px; border: 1px solid var(--line); display: block; }
