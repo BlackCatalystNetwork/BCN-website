@@ -518,3 +518,27 @@ test('guides send their last update as dateModified, and the 404 page is noindex
   assert.match(notFound, /<meta name="robots" content="noindex"/);
   assert.doesNotMatch(notFound, /rel="canonical"/);
 });
+
+test('events hub has live and on-demand sections with progressive enhancement', async () => {
+  const { upcomingWebinars, eventTopics, externalEvents, upcomingExternalEvents, upcoming } = await import('../src/webinars.ts');
+  const hub = readFileSync(join(dist, 'webinars/index.html'), 'utf8');
+  for (const id of ['upcoming', 'recordings', 'resources', 'past']) assert.match(hub, new RegExp('id="' + id + '"'));
+  assert.match(hub, /id="event-topic"/);
+  assert.match(hub, /data-event-filters[^>]*hidden|hidden[^>]*data-event-filters/);
+  assert.match(hub, /<script src="\/js\/upcoming\.js" defer><\/script>/);
+  assert.ok(existsSync(join(dist, 'js/upcoming.js')));
+  for (const event of upcomingWebinars) {
+    assert.ok(eventTopics.includes(event.topic));
+    assert.ok(Date.parse(event.start) < Date.parse(event.end));
+    assert.ok(upcoming(new Date(Date.parse(event.end) - 1)).includes(event));
+    assert.ok(!upcoming(new Date(event.end)).includes(event));
+  }
+  for (const event of externalEvents) {
+    assert.ok(eventTopics.includes(event.topic));
+    assert.ok(event.url.startsWith('https://'));
+    assert.ok(Date.parse(event.start) < Date.parse(event.end));
+    assert.ok(upcomingExternalEvents(new Date(Date.parse(event.end) - 1)).includes(event));
+    assert.ok(!upcomingExternalEvents(new Date(event.end)).includes(event));
+  }
+  assert.doesNotMatch(hub, /meet\.google\.com|zoom\.us\/j\//i, 'private meeting links must not be published');
+});
