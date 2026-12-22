@@ -3,6 +3,7 @@ title: 'Hiring in Canada: BCN Talent vs a recruitment agency vs posting a job yo
 seoTitle: 'BCN Talent vs a recruitment agency vs posting a job'
 description: 'Three ways to fill a hard-to-fill professional role in Canada, what each costs you in time and money up front, and when each one makes sense.'
 date: 2026-11-28
+updatedDate: 2026-12-22
 topic: Hiring in Canada
 image: /images/uploads/guide-bcn-talent-vs-recruitment-agency-vs-posting-a-job.jpg
 imageAlt: 'A hiring manager and a candidate talking across a desk in an office'
@@ -50,7 +51,7 @@ BCN Talent is the recruitment service of Black Catalyst Network, a community of 
 - **Cost:** nothing upfront, and you only pay if you hire. Pricing depends on the role; Banks will walk you through it on a call. Candidates never pay.
 - **Your time:** lower. An in-house HR professional screens every candidate before you see them.
 - **Who you reach:** experienced professionals from BCN's community, across finance and accounting, compliance, administration, project coordination, technology, customer success and marketing.
-- **If the hire doesn't work out:** placed candidates come with a replacement guarantee.
+- **If the hire doesn't work out:** placed candidates come with a 90-day replacement guarantee.
 - **What we don't fill:** roles that need a licence, such as engineering, healthcare or skilled trades.
 
 BCN is a certified Black business (BEBC #B8001).
@@ -65,6 +66,8 @@ Whichever route you choose, ask these before you sign anything:
 3. Who screens the candidates, and how?
 4. What happens if the hire leaves in the first few months?
 5. Do candidates pay anything? (They shouldn't.)
+
+Before selecting a recruitment route, define the role's essential skills, agreed pay range, interview ownership and decision criteria. Ask how candidate information is collected and shared, and whether references and credentials are verified. Keep candidate data restricted to people who need it for the hiring decision.
 
 ## Next step
 If you have a role that's been hard to fill, [book a call with Banks](https://calendar.app.google/YTeGdb58SaM6V5qJ6).

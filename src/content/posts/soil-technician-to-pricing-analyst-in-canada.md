@@ -3,6 +3,7 @@ title: 'From soil technician in Nigeria to pricing analyst in Canada'
 seoTitle: 'Soil technician to pricing analyst in Canada'
 description: 'A Nigerian geology graduate on moving from survival jobs and a government role into pricing analysis, and how one college project won the interview.'
 date: 2026-11-29
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-soil-technician-to-pricing-analyst-in-canada.jpg
 imageAlt: 'A team at a whiteboard with a chart on it, in a meeting room'
@@ -105,3 +106,5 @@ It's mostly Excel and Power BI. But the most important things are critical think
 - **Be someone people want to work with.** Landing a job doesn't mean being an expert from day one. Most companies can teach technical skills. What they really want to know is whether they can work with you.
 
 Read more in our guides to [converting your resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/) and [contract roles in Canada](/resources/contract-roles-in-canada-for-newcomers/). To see which Canadian roles fit your experience, try the free [BCN career app](https://careers.blackcatalystnetwork.ca).
+
+**BCN practice exercise:** Build a small pricing analysis in Excel or Power BI using synthetic sales and cost data. Calculate gross margin, compare volume and revenue across price scenarios, and explain a recommendation with its limitations. Label it a concept project and show the assumptions; don't present the figures as real company results.

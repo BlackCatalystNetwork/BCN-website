@@ -2,6 +2,7 @@
 title: How to get a job in marketing and communications in Canada
 description: Takeaways from BCN's expert panel on moving into Canadian marketing and communications roles as a skilled newcomer.
 date: 2026-07-25
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-how-to-get-a-job-in-marketing-communications-in-canada.jpg
 imageAlt: 'A team working at a long table in a bright office'
@@ -20,7 +21,7 @@ faq:
   - q: Should I take an entry-level marketing job to get into the Canadian market?
     a: Not if you have senior experience and are staying in the same lane. Aim for roles that match your level, and step down only if you are deliberately changing to a new specialization.
 ---
-Breaking into Canadian marketing and communications can feel like a closed loop: employers ask for Canadian market knowledge, but you can't show it until someone hires you. The newcomers who get through change how they present their international experience, show measurable results and treat the search as a structured campaign. Success is not only possible—it is achievable with the right strategy, mindset, and adaptability.
+Breaking into Canadian marketing and communications can feel like a closed loop: employers ask for Canadian market knowledge, but you can't show it until someone hires you. The newcomers who get through change how they present their international experience, show measurable results and treat the search as a structured campaign. The panel shared practical ways to make international experience easier for Canadian hiring teams to assess.
 
 Recently, the Black Catalyst Network hosted an expert panel of seasoned professionals to discuss how individuals from diverse backgrounds can successfully bridge the gap into specialized Canadian corporate roles. Our speakers, who have successfully navigated this transition, shared invaluable insights on how to pivot your international experience into thriving Canadian careers.
 
@@ -63,6 +64,12 @@ One of the most important takeaways from our discussion was the need for a minds
 
 - **Don’t settle:** Do not feel pressured to accept entry-level roles if you possess senior-level experience. While “survival” roles may be necessary for short-term stability, be strategic about your long-term path. If you are qualified for senior roles, aim for them—the market rewards those who communicate their value with confidence.
 - **Your background is an asset:** Your experience in international markets is a competitive advantage. You have likely navigated complex environments, adapted to rapid changes, and mastered the art of “doing more with less.” When positioned correctly, these traits are exactly what Canadian employers are looking for in resilient, high-performing leaders.
+
+## Build a portfolio for the role you want
+
+Choose the work you want to be hired for. A marketing operations specialist might show a campaign measurement plan; an internal communicator might show a change announcement, manager briefing and employee questions; a product communicator might prepare a release note and customer notice. Add a short explanation of the audience, the problem, your decisions and how you would measure results. Label fictional samples clearly, and remove confidential details from real work.
+
+If you want to work in technology communications or AI adoption, add a practical sample that explains what changes for employees when a new tool launches, what they should do differently, what data they must protect and how they can get support. See [AI skills for marketers](/resources/ai-skills-for-marketers-in-canada/) and [AI governance careers](/resources/move-into-ai-governance-in-canada/) for related projects.
 
 ## 5. Navigating career transitions
 Transitioning your career is challenging and may sometimes require a strategic adjustment. To reconcile your path: don’t step down simply to break into the market; step down only if you are choosing to change lanes into a new specialization. Audit your experience honestly and streamline your resume to focus on the specific lane you are targeting. Success comes from keeping your outreach targeted, persistent, and strategically aligned with your long-term value.

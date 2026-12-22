@@ -3,6 +3,7 @@ title: 'From risk analyst in Nigeria to AVP at a global bank in Canada: why the 
 seoTitle: 'From risk analyst in Nigeria to AVP at a bank in Canada'
 description: 'A Nigerian risk professional on landing a bank job in Canada before arriving, earning an AVP promotion, and why his CFA did more than a $100k MBA.'
 date: 2026-12-05
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-from-risk-analyst-nigeria-to-avp-risk-management-canada.jpg
 imageAlt: 'A pen pointing at printed financial charts next to a tablet and a calculator'
@@ -97,6 +98,8 @@ He arrived in a mid-level role without the professional network he had built in 
 
 - **Skip the part-time MBA if** you already have a solid role in your field and hope the letters after your name will speed up promotions in the same lane.
 - **Consider a full-time MBA if** you're using study as your route to Canada, or making a complete career change, for example from consulting into investment banking. In his view, it's full-time students who get the summer internships, case competitions and campus recruiting that make big switches possible.
+
+**BCN practice exercise:** Use a made-up bank balance sheet and prepare a one-page risk report. Define a hypothetical liquidity or market risk exposure, document the assumptions, run a simple adverse scenario and explain what a manager should monitor or escalate. Do not use your employer's internal positions, client details or risk limits. Before buying a credential or enrolling in an MBA, compare the requirements in your target postings and weigh the full cost, time and opportunity cost against your own goals.
 
 ## Key takeaways for newcomers aiming for risk roles in Canada
 

@@ -3,6 +3,7 @@ title: 'From food scientist in Nigeria to product development manager in Canada'
 seoTitle: 'Food scientist to product development manager in Canada'
 description: 'A Nigerian food scientist on landing her first food job in Canada in 8 months, rewriting her résumé around results and turning contracts into a permanent role.'
 date: 2026-11-22
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-food-scientist-to-product-development-manager-in-canada.jpg
 imageAlt: 'Two colleagues going over notes at a laptop'
@@ -94,3 +95,5 @@ These days I mentor newcomers through TRIEC (Toronto Region Immigrant Employment
 Your experience from home counts, so don't assume you need to start over. Apply with confidence and talk about your wins.
 
 Read more in our guides to [contract roles in Canada](/resources/contract-roles-in-canada-for-newcomers/) and [converting your resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/). To see which Canadian roles fit your experience, try the free [BCN career app](https://careers.blackcatalystnetwork.ca).
+
+**BCN practice exercise:** For product development, prepare a conceptual product brief showing the target customer, product requirements, proposed quality checks, cost assumptions and handoffs between development, quality and manufacturing. Explain how you would verify food safety and regulatory requirements with the appropriate specialists before any real launch. Do not publish proprietary formulas or imply that the concept is approved for sale.

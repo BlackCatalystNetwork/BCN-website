@@ -2,6 +2,7 @@
 title: 'How to pick an AI tool for your Canadian resume'
 description: Four questions to pick a free or low-cost AI tool to review your resume, a 15-minute test before you commit, and what to watch out for.
 date: 2026-10-26
+updatedDate: 2026-12-22
 topic: Job search foundations
 image: /images/uploads/guide-choose-an-ai-tool-for-your-resume.jpg
 imageAlt: 'A professional at a desk with a laptop and printed charts'
@@ -66,6 +67,8 @@ You don't have to pick one. Some members draft their resume in Claude, where wit
 Take one bullet and one job posting. Give two tools, if you have time, the exact same prompt: assess fit first, name gaps, use Canadian standards for your province, and do not invent experience.
 
 Then check three things: Did it keep your facts true? Does it still sound like you? Did it name a real gap, or just praise you? Pick the one that passes those three, not the one with the longest answer.
+
+Score each tool using the same four checks: factual accuracy, fit with the posting, clarity of edits and privacy controls. Ask it to show which part of your original experience supports every new claim. Before uploading any file, read the provider's data-use and retention settings; delete or replace employers, client names and other private information when those details aren't needed. Review the final resume yourself before sending it. Never give a job-search assistant permission to submit applications without checking what it will send.
 
 ## Watch out, whichever tool you choose
 - It returns the same resume unchanged, even after an ATS request. One member hit this. Do not assume it changed.

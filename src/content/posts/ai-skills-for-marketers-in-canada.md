@@ -2,6 +2,7 @@
 title: "AI skills for marketers in Canada: 11 practical projects"
 description: 'Eleven practical AI projects for marketers, five of them with no ad budget, plus the Canadian rules and a free Excel template.'
 date: 2026-11-08
+updatedDate: 2026-12-22
 topic: AI and future skills
 image: /images/uploads/guide-ai-skills-for-marketers-in-canada.jpg
 imageAlt: 'Colleagues working on laptops around a shared table'
@@ -132,6 +133,8 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 
 ## Show your work
 Pick two or three projects that fit the jobs you want. Write each one up on one page: the problem, what you did, the tools, the result and what you learned. Put real numbers you can back up on your resume, for example "Built a weekly report that saved the team [X] hours a week." Share the write-ups on LinkedIn, and walk through one in interviews.
+
+For each automation project, keep the original manual workflow and compare it against the AI-assisted version using the same sample inputs. Record time spent including review and corrections, source accuracy, errors and whether a person approved the final output. Use synthetic or permissioned data, and keep unfinished experiments labelled as such. A time-saving claim should reflect measured work, not the tool's estimated savings.
 
 ## Job titles to search
 - Marketing operations specialist

@@ -3,6 +3,7 @@ title: 'From project manager to technical program manager in Canada'
 seoTitle: 'Project manager to technical program manager in Canada'
 description: 'A Nigerian engineer turned PM on moving into technical program management in Canada: what opened the door, a normal week, certs worth it and the hard parts.'
 date: 2026-11-24
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-project-manager-to-technical-program-manager-in-canada.jpg
 imageAlt: 'Three colleagues discussing work at a laptop in a meeting room'
@@ -110,3 +111,5 @@ Do it, if you like solving problems.
 A lot of PMs at customer-facing and vendor companies follow deployment playbooks to deliver for their organization. These are implementation PMs. If that's enough for you, that's great. Love that for you.
 
 But if running the same project at many different companies gets boring and you want to do more, technical PM is the way. In a job that uses your full capacity, it's incredibly rewarding. It also helps to have an entrepreneurial, self-starter attitude, because many of your ideas really get a chance to shape where your organization goes.
+
+**BCN practice exercise:** For a fictional software rollout, create a dependency map, risk register, release readiness checklist and rollback decision. Explain what engineering owns versus what you own, how you would identify a blocked integration, and who decides whether to delay a launch. Use this as evidence of technical delivery judgement, not as a claim that you engineered the system.

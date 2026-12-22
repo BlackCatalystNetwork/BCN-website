@@ -2,6 +2,7 @@
 title: '10 AI skills for HR professionals in Canada'
 description: 'Ten practical steps for HR professionals moving into AI work, plus the Canadian rules on AI in hiring and a free Excel risk register.'
 date: 2026-11-08
+updatedDate: 2026-12-22
 topic: AI and future skills
 image: /images/uploads/guide-hr-to-ai-governance-in-canada.jpg
 imageAlt: 'A group working through papers together at a meeting table'
@@ -18,13 +19,13 @@ faq:
   - q: Do HR professionals need to learn to code to work with AI?
     a: No. Most AI roles in HR need AI literacy, good prompting, data skills and judgement, not model building. Basic spreadsheet and dashboard skills go a long way.
   - q: What rules apply to AI in hiring in Canada?
-    a: In Ontario, employers with 25 or more employees must say in public job postings if they use AI to screen, assess or select applicants, and those postings can no longer require Canadian experience. Human rights laws across Canada ban discrimination in hiring, including by a tool, and privacy laws cover applicant and employee information. Check official sources, because this is changing.
+    a: In Ontario, covered publicly advertised postings from employers with 25 or more employees must disclose AI use for screening, assessment or selection, and cannot require Canadian experience. Human rights laws across Canada ban discrimination in hiring, including by a tool, and privacy laws cover applicant and employee information. Check official sources, because this is changing.
   - q: What should an HR professional build to show AI skills?
     a: Two or three small projects with a written result, such as a policy and risk register for an AI hiring tool, a structured interview kit or a turnover dashboard. Finished work shows more than a list of transferable skills.
 ---
 *Rules in this area change quickly. This guide reflects what applies in Canada as of November 2026, so check the official sources before you rely on any of it.*
 
-You don't have to leave HR to build an AI-focused career. Since January 1, 2026, Ontario employers with 25 or more employees must say in public job postings if they use AI to screen, assess or select applicants. That puts HR at the centre of how AI is used in hiring.
+You don't have to leave HR to build an AI-focused career. Since January 1, 2026, Ontario employers with 25 or more employees must disclose such AI use in covered public job postings. Read [Ontario's posting rules and exceptions](https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job). That puts HR at the centre of how AI is used in hiring.
 
 AI is already inside HR. It writes job ads, screens resumes, drafts interview questions, answers employee questions and predicts who might leave. Every one of those tools needs someone who understands people, fairness, privacy and the law to decide how it is used. That is HR's job, and it is a strong way into AI work.
 
@@ -123,6 +124,8 @@ Pick two or three of the projects above, ideally ones that fit your path.
 - **On your resume:** use real numbers you can back up, for example "Built prompt templates that cut job description drafting time by [X%]."
 - **On LinkedIn:** share the documents as PDFs, with a short post on what you learned.
 - **In interviews:** walk through one project from start to finish, including what you checked and what you would do differently.
+
+Before publishing a project, document how you checked it. For a sample screening tool, create fictional applicant profiles covering different career histories, international qualifications and career gaps. Apply the same job-relevant criteria, compare outputs and have a person review any inconsistent outcomes. Keep a record of the tool version, examples tested, decisions and changes made. This exercise can identify concerns, but does not establish that a hiring tool is free of discrimination. Use only authorised or synthetic data.
 
 ## Credentials
 In Canada the main HR designation is the CPHR (CHRP and CHRL in Ontario). Short courses on AI basics, people analytics or your HR system can help, but finished projects show more than a certificate on its own.

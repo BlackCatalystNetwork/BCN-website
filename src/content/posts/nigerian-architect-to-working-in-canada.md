@@ -2,7 +2,7 @@
 title: 'Architect licensing and jobs in Canada: CACB and BEFA guide'
 description: 'Roles you can take before you are licensed, the CACB and BEFA pathways, and how a Nigerian architect and former firm owner landed a designer role in four weeks.'
 date: 2026-10-24
-updatedDate: 2026-12-05
+updatedDate: 2026-12-22
 topic: Regulated professions
 image: /images/uploads/guide-nigerian-architect-to-working-in-canada.jpg
 imageAlt: 'Hands marking up architectural drawings with rulers'
@@ -36,7 +36,7 @@ This guide puts his full interview together with the practical steps: the roles 
 
 ## 1. Work now, before you're licensed
 
-You can't call yourself an architect or stamp drawings in Canada until you're registered with the provincial association: the AAA in Alberta, the OAA in Ontario, the AIBC in British Columbia or the OAQ in Quebec. But you can work in an architecture firm straight away in a related role, and that work counts towards licensing.
+You can't call yourself an architect or stamp drawings in Canada until you're registered with the provincial association: the AAA in Alberta, the OAA in Ontario, the AIBC in British Columbia or the OAQ in Quebec. You may work in a related role before registration, within the permitted scope. Confirm which work can count towards licensure and what supervision or enrolment the regulator requires.
 
 | Role | Why it works |
 |---|---|
@@ -103,6 +103,8 @@ His experience highlights an important point: years of experience alone do not d
 > - Use [What’s my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) to find the Canadian title for your current role.
 > - Start from BCN’s free [ATS-friendly resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/) and check it with the [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/).
 > - Licensed in engineering instead? Read [from internationally trained electrical engineer to P.Eng in Manitoba](/resources/electrical-engineer-nigeria-to-canada/).
+
+**BCN note:** Before paying for a pathway, use the [Regulatory Organizations of Architecture in Canada's BEFA guidance](https://roac.ca/foreign-trained-architects/broadly-experienced-foreign-architect-befa/) and confirm eligibility and documentation with the regulator where you intend to practise. For a portfolio, describe your own responsibilities on each project, with permission to show any drawings. An international project can demonstrate design judgement even when Canadian code compliance has not been assessed.
 
 ## 3. The reality check: codes, climate and construction
 

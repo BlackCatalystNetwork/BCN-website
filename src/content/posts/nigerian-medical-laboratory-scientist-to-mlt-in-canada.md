@@ -3,6 +3,7 @@ title: How to become a medical laboratory technologist in Canada with a Nigerian
 seoTitle: 'Nigerian medical laboratory scientist to MLT in Canada'
 description: 'Learn how a Nigerian-trained medical laboratory scientist qualified in Canada, including assessment, documents, examination costs and working while qualifying.'
 date: 2026-12-15
+updatedDate: 2026-12-22
 topic: Regulated professions
 image: /images/uploads/guide-nigerian-medical-laboratory-scientist-to-mlt-in-canada.jpg
 imageAlt: 'A woman in a lab coat smiles as she works at a lab bench while a colleague looks on'
@@ -131,6 +132,8 @@ You do not have to abandon your scientific background simply because the MLT pat
 Consider related employment, review recognized assistant training where necessary and explore other scientific careers. Clinical research is one option worth investigating, particularly if you have research, documentation or data-handling experience. It has its own entry requirements and is not an automatic alternative qualification.
 
 Read our [clinical research career guide](/resources/how-to-get-into-clinical-research-in-canada/) to understand that pathway.
+
+Before paying for any step, keep a document tracker with the issuing institution, recipient, required format, submission status and deadline. Ask the relevant regulator or assessment body to confirm whether your intended practice area and province require the same documents. Keep personal records private. Use fictional examples if you share a competency portfolio publicly.
 
 ## Where to start
 

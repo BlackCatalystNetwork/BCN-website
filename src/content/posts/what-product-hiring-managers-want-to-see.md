@@ -2,6 +2,7 @@
 title: '8 product manager interview tips for newcomers in Canada'
 description: 'Why product manager candidates get turned down after the interview, and how to fix it: work links on your resume, mock interviews and thinking out loud.'
 date: 2026-11-22
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-what-product-hiring-managers-want-to-see.jpg
 imageAlt: 'A team putting their hands together over a meeting table'
@@ -122,6 +123,10 @@ If you didn't do something, don't talk about it as yours. Interviewers will ask 
 - **It's fine to say you don't know.** "I didn't work on that part, but here's how I'd find out" is better than a guess.
 
 If you're newer to Canada, you may be tempted to stretch your experience to make up for not having Canadian experience. Don't. Your real work is enough when you explain it clearly.
+
+### Example: sign-ups suddenly drop
+
+Start by asking whether the metric definition, tracking or reporting period changed. If the decline is real, segment by platform, acquisition channel, geography and funnel stage. Compare the timing with releases and outages. Pick the most plausible cause based on evidence and say what you would check next, what you would not conclude yet, and how you would verify that a fix worked. This is an illustrative practice question, not a real company case.
 
 ## Before your next product interview
 

@@ -3,6 +3,7 @@ title: 'From construction management abroad to procurement leader in Canada: a m
 seoTitle: 'Construction management to procurement in Canada'
 description: 'A BCN member on breaking into supply chain and procurement in Canada: a first buyer job through work-study, the PMP, specializing and three mentors.'
 date: 2026-12-06
+updatedDate: 2026-12-22
 topic: Career pivots
 image: /images/uploads/guide-construction-management-to-procurement-in-canada.jpg
 imageAlt: 'A colleague hands a folder to a woman working on a laptop at an office desk'
@@ -61,7 +62,7 @@ faq:
 
 "I hold several certifications, but I always recommend starting with the PMP. It's the most affordable and accessible, and it's the one employers ask for most often. Certifications are worth it, because they often decide whether your resume makes the shortlist. My advice is to start with the most affordable and accessible one, then build from there."
 
-*Before you plan for the PMP: the Project Management Institute (PMI) asks for 36 months of experience leading projects in the past eight years if you have a four-year degree (60 months without one), plus 35 hours of project management training. Check the current rules and exam fee on [PMI's PMP page](https://www.pmi.org/certifications/project-management-pmp).*
+*Before you plan for the PMP: the Project Management Institute (PMI) asks for project leadership experience within the eligibility window and qualifying project management education. The current eligibility rules use a ten-year lookback; the required months depend on your education pathway. Check the current rules and exam fee on [PMI's PMP page](https://www.pmi.org/certifications/project-management-pmp).*
 
 ### 6. Did co-op, an internship or a Canadian degree make a difference?
 
@@ -99,6 +100,8 @@ faq:
 ### 12. What's one thing you'd tell someone trying to break in today?
 
 "Find at least three mentors, and settle on a specific role before you go further. Clarity of direction, together with guidance from people who have done it, will speed up your progress a great deal."
+
+**BCN practice exercise:** Translate a construction procurement example into a supplier comparison. Use fictional supplier bids and compare cost, delivery dates, quality requirements and contractual risks. Add a short recommendation explaining the trade-offs, not just the cheapest price. This can become a portfolio sample for buyer, procurement coordinator or sourcing analyst roles.
 
 ## Key takeaways for newcomers aiming for supply chain roles in Canada
 
