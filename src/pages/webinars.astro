@@ -1,61 +1,124 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site, mailto } from '../site.config';
-import { webinars, upcoming, when } from '../webinars';
+import { webinars, upcoming, upcomingExternalEvents, eventTopics, when } from '../webinars';
 import { latestVideos, CHANNEL_URL } from '../lib/youtube.mjs';
 import { formatDate } from '../posts';
 const recordings = site.webinarPlaylistId ? await latestVideos(15, site.webinarPlaylistId) : [];
-// Link the playlist only when YouTube returned it, so a wrong ID never leaves a broken button.
 const playlistUrl = recordings.length > 0 ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
 const signUp = mailto('Webinars');
-const next = upcoming(); // newsletter form removed 2026-11-28 (Banks sends it from Gmail)
+const next = upcoming();
+const external = upcomingExternalEvents();
 ---
-<Base title="Free Canadian career webinars for newcomers" description="Free live online webinars for Black professionals and skilled newcomers in Canada: resumes, interviews, LinkedIn and careers by sector.">
-  <section class="section">
-    <div class="wrap narrow">
-      <h1>Webinars</h1>
-      <p class="lead">Free live online sessions with professionals working in their field. Resumes, interviews, LinkedIn and careers by sector, with time for your questions.</p>
+<Base title="Free Canadian career webinars for newcomers" description="Discover free upcoming career webinars, online events and on-demand recordings for Black professionals and skilled newcomers in Canada.">
+  <section class="section feature events-hero">
+    <div class="wrap">
+      <h1>Events and webinars</h1>
+      <p class="lead">Learn from professionals working in Canada. Join a live session or watch past webinars at your own pace.</p>
       <div class="actions">
-        <a class="btn" href={signUp}>Get webinar invites</a>
-        <a class="btn ghost" href={playlistUrl}>Watch recordings</a>
+        <a class="btn" href="#upcoming">Explore upcoming events</a>
+        <a class="btn ghost" href="#recordings">Watch recordings</a>
       </div>
     </div>
   </section>
 
-  {next.length > 0 && (
-    <section class="section soft" id="upcoming" data-upcoming>
-      <div class="wrap">
-        <h2>Upcoming webinars</h2>
+  <section class="section soft" id="upcoming" data-upcoming>
+    <div class="wrap">
+      <h2>Upcoming events</h2>
+      <div class="event-filter" data-event-filters hidden>
+        <label for="event-topic">Filter by topic</label>
+        <select id="event-topic" data-event-topic>
+          <option value="">All topics</option>
+          {eventTopics.map((topic) => <option value={topic}>{topic}</option>)}
+        </select>
+        <p class="filter-status" data-event-status role="status"></p>
+      </div>
+      <div data-event-group hidden={next.length === 0}>
+        <h3 class="group-title">BCN webinars</h3>
         <ol class="events">
           {next.map((w) => {
             const t = when(w);
             return (
-              <li class="card event" data-ends={w.end}>
-                {w.flyer
-                  ? <img class="event-flyer" src={`/images/webinars/${w.flyer}`} alt={`Flyer: ${w.title}, with ${w.speaker}, ${t.day}`} width="640" height="800" loading="lazy" />
-                  : <time class="event-date" datetime={w.start}><span>{t.month}</span>{t.date}</time>}
-                <div class="event-body">
-                  <h3>{w.title}</h3>
-                  <p class="event-speaker">{w.speaker}{w.role && <span>, {w.role.toLowerCase()}</span>}</p>
-                  <p class="event-when">{t.day} · {t.time} · Online</p>
-                  <p>{w.about}</p>
-                  <div class="event-actions">
-                    <a class="btn" href={mailto(`Webinar: ${w.title}`)}>Get the link</a>
-                    <a class="btn ghost" href={`/webinars/calendar/${w.slug}.ics`} download>Add to calendar</a>
+              <li class="card event" data-ends={w.end} data-topic={w.topic}>
+                <div class="event-main">
+                  {w.flyer
+                    ? <img class="event-flyer" src={`/images/webinars/${w.flyer}`} alt="" width="640" height="800" loading="lazy" />
+                    : <time class="event-date" datetime={w.start}><span>{t.month}</span>{t.date}</time>}
+                  <div class="event-body">
+                    <p class="event-topic">{w.topic}</p>
+                    <h3>{w.title}</h3>
+                    <p class="event-speaker">{w.speaker}{w.role && <span>, {w.role.toLowerCase()}</span>}</p>
+                    <p class="event-when"><time datetime={w.start}>{t.day}</time><br />{t.time} · Online · Free</p>
+                    <p>{w.about}</p>
                   </div>
+                </div>
+                <div class="event-actions">
+                  <a class="btn" href={mailto(`Webinar: ${w.title}`)}>Get the link</a>
+                  <a class="btn ghost" href={`/webinars/calendar/${w.slug}.ics`} download>Add to calendar</a>
                 </div>
               </li>
             );
           })}
         </ol>
       </div>
-    </section>
-  )}
+      {external.length > 0 && (
+        <div class="external-group" data-event-group>
+          <h3 class="group-title">Events from other organisations</h3>
+          <p>These events are independently organised. Registration is handled by the event organiser.</p>
+          <ol class="events">
+            {external.map((w) => (
+              <li class="card event external-event" data-ends={w.end} data-topic={w.topic}>
+                <div class="event-body">
+                  <p class="event-topic">{w.topic}</p>
+                  <h3>{w.title}</h3>
+                  <p class="event-speaker">{w.organiser}</p>
+                  <p class="event-when"><time datetime={w.start}>{w.timeLabel}</time> · Online · Free</p>
+                  <p>{w.about}</p>
+                </div>
+                <div class="event-actions">
+                  <a class="btn" href={w.url} rel="external">Register with the organiser</a>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+      <p data-event-empty hidden={next.length + external.length !== 0}>No upcoming events are listed right now. Check our recordings or get invites for the next session.</p>
+      <div class="actions"><a class="btn ghost" href={signUp}>Get webinar invites</a></div>
+    </div>
+  </section>
 
-  <section class="section">
+  <section class="section" id="recordings">
     <div class="wrap">
-      <h2>Free prompts from our webinars</h2>
-      <div class="grid">
+      <h2>Watch on demand</h2>
+      {recordings.length > 0 ? (
+        <>
+          <div class="event-filter" data-recording-filters hidden>
+            <label for="recording-search">Search recordings</label>
+            <input id="recording-search" type="search" data-recording-search placeholder="Search by title" />
+            <p class="filter-status" data-recording-status role="status"></p>
+          </div>
+          <div class="recordings-grid" data-recording-list>
+            {recordings.map((v) => (
+              <a class="card video" href={v.url} data-recording={v.title}>
+                <img src={v.thumbnail} alt="" loading="lazy" width="480" height="360" />
+                {v.published && <time datetime={v.published.toISOString()}>{formatDate(v.published)}</time>}
+                <h3>{v.title}</h3>
+                <span class="more">Watch recording →</span>
+              </a>
+            ))}
+          </div>
+          <p data-recording-empty hidden>No recordings match your search.</p>
+        </>
+      ) : <p>Find recorded sessions on the BCN YouTube channel.</p>}
+      <div class="actions"><a class="btn" href={playlistUrl}>All recordings on YouTube</a></div>
+    </div>
+  </section>
+
+  <section class="section soft" id="resources">
+    <div class="wrap">
+      <h2>Resources from our webinars</h2>
+      <div class="recordings-grid">
         <a class="card guide-link" href="/webinars/let-ai-apply-for-you/">
           <h3>Let AI apply for you</h3>
           <p>Emeka Paul's prompts for tailoring your resume and cover letter with AI, and for setting up an AI job search assistant.</p>
@@ -65,24 +128,7 @@ const next = upcoming(); // newsletter form removed 2026-11-28 (Banks sends it f
     </div>
   </section>
 
-  {recordings.length > 0 && (
-    <section class="section soft">
-      <div class="wrap">
-        <h2>Recordings</h2>
-        <div class="grid">
-          {recordings.map((v) => (
-            <a class="card video" href={v.url}>
-              <img src={v.thumbnail} alt="" loading="lazy" width="480" height="360" />
-              {v.published && <time datetime={v.published.toISOString()}>{formatDate(v.published)}</time>}
-              <h3>{v.title}</h3>
-            </a>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <section class="section">
+  <section class="section" id="past">
     <div class="wrap">
       <h2>Past webinars</h2>
       <div class="flyers">
@@ -100,28 +146,38 @@ const next = upcoming(); // newsletter form removed 2026-11-28 (Banks sends it f
 </Base>
 
 <style>
-  .events { list-style: none; padding: 0; margin: 0; display: grid; gap: 24px; }
-  .event { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
-  .event:has(.event-flyer) { grid-template-columns: 200px 1fr; }
+  .events-hero .lead { max-width: 690px; }
+  .events { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .group-title { margin: 24px 0 16px; }
+  .external-group { margin-top: 40px; }
+  .external-group > p { color: var(--muted); max-width: 68ch; }
+  .event { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+  .event-main { display: grid; grid-template-columns: minmax(90px, 125px) minmax(0, 1fr); gap: 18px; align-items: start; }
   .event-date { display: flex; flex-direction: column; align-items: center; justify-content: center; aspect-ratio: 1; border-radius: 12px; background: var(--navy); color: #fff; font-family: var(--heading); font-size: 2.6rem; font-weight: 700; line-height: 1; }
   .event-date span { color: var(--gold); font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
-  .event-flyer { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  .event-flyer { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  .event-body { min-width: 0; overflow-wrap: anywhere; }
   .event-body h3 { margin-top: 0; }
+  .card .event-topic { color: var(--green-dark); font-size: 0.875rem; font-weight: 600; margin: 0 0 8px; }
   .card .event-speaker { color: var(--ink); font-weight: 600; margin-bottom: 4px; }
   .event-speaker span { font-weight: 400; color: var(--muted); }
   .event-when { font-size: 0.95rem; margin-bottom: 10px; }
-  .event-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
-  @media (max-width: 560px) { .event, .event:has(.event-flyer) { grid-template-columns: 1fr; gap: 16px; } .event-date { width: 88px; font-size: 2rem; } }
-  .flyers { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; margin-bottom: 32px; }
+  .event-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); }
+  .event-actions .btn { text-align: center; max-width: 100%; min-height: 44px; white-space: normal; }
+  .event-filter { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; }
+  .event-filter label { font-weight: 600; }
+  .event-filter select, .event-filter input { font: inherit; min-height: 44px; max-width: 100%; padding: 8px 12px; border: 1px solid var(--field); border-radius: 8px; color: var(--ink); background: var(--surface); }
+  .filter-status { margin: 0; color: var(--muted); font-size: 0.9rem; }
+  .recordings-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .flyers { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 28px; margin-bottom: 32px; }
   .flyers figure { margin: 0; }
   .flyers img { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 12px; border: 1px solid var(--line); display: block; }
-  .flyers figcaption { margin-top: 12px; font-weight: 600; color: var(--ink); }
+  .flyers figcaption { margin-top: 12px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
   .flyers figcaption span { display: block; font-weight: 400; color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
-  .guide-link { text-decoration: none; color: var(--ink); }
-  .guide-link:hover h3 { color: var(--green-dark); }
-  .video { text-decoration: none; color: var(--ink); }
-  .video:hover h3 { color: var(--green-dark); }
+  .guide-link, .video { text-decoration: none; color: var(--ink); min-width: 0; overflow-wrap: anywhere; }
+  .guide-link:hover h3, .video:hover h3 { color: var(--green-dark); }
   .video img { border-radius: 10px; margin: -8px -8px 16px; width: calc(100% + 16px); aspect-ratio: 16 / 9; object-fit: cover; background: var(--soft); }
   .video time { color: var(--muted); font-size: 0.9rem; margin-bottom: 6px; }
-  @media (max-width: 560px) { .flyers { grid-template-columns: 1fr 1fr; gap: 16px; } .flyers figcaption { font-size: 0.9rem; } }
+  @media (max-width: 900px) { .events { grid-template-columns: 1fr; } .recordings-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .event-main { grid-template-columns: 1fr; gap: 16px; } .event-flyer { max-width: 175px; } .event-date { width: 88px; font-size: 2rem; } .recordings-grid { grid-template-columns: 1fr; } .flyers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } .flyers figcaption { font-size: 0.9rem; } }
 </style>

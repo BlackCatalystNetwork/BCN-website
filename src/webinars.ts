@@ -27,7 +27,11 @@ export const webinars: Webinar[] = [
 // `flyer`: the speaker graphic in public/images/webinars/ (640x800 JPEG, same as the past flyers); until
 // Banks sends it the card shows the date instead. Never publish the meeting link: people ask for it by email.
 // Speakers who present off camera get no photo and are named the way Banks names them on the invite.
+export const eventTopics = ['Job search', 'Career pathways', 'Technology and AI'] as const;
+export type EventTopic = typeof eventTopics[number];
+
 export interface UpcomingWebinar {
+  topic: EventTopic;
   slug: string; // also the .ics file name
   title: string;
   start: string; // ISO 8601 with offset, Alberta time
@@ -39,13 +43,41 @@ export interface UpcomingWebinar {
 }
 
 export const upcomingWebinars: UpcomingWebinar[] = [
-  { slug: '2027-01-interview-prep', title: 'Interview prep and storytelling', start: '2027-01-16T10:00:00-06:00', end: '2027-01-16T11:00:00-06:00', speaker: 'Favour Omenai', role: 'Talent acquisition consultant', about: 'Tips and tricks for telling your story in a Canadian interview.', flyer: '2027-01-interview-prep.jpg' },
-  { slug: '2027-01-newcomer-to-promoted', title: 'From newcomer to promoted', start: '2027-01-30T10:00:00-06:00', end: '2027-01-30T11:00:00-06:00', speaker: 'Princewill Akuma', about: 'Winning your first role abroad and building a LinkedIn presence that gets you seen.', flyer: '2027-01-newcomer-to-promoted.jpg' },
-  { slug: '2027-02-property-management', title: 'Careers in property management', start: '2027-02-06T10:00:00-06:00', end: '2027-02-06T11:30:00-06:00', speaker: 'Frances', role: 'Senior property manager', about: 'What property management work looks like and how people in our community get into it.', flyer: '2027-02-property-management.jpg' },
-  { slug: '2027-02-engineering-licensing', title: "A Black immigrant's journey to professional engineering licensing in Canada", start: '2027-02-20T10:00:00-06:00', end: '2027-02-20T11:00:00-06:00', speaker: 'Tomisin Michael', about: 'One engineer’s route to a professional licence in Canada.', flyer: '2027-02-engineering-licensing.jpg' },
-  { slug: '2027-03-compensation-negotiation', title: 'Compensation negotiation', start: '2027-03-20T10:00:00-06:00', end: '2027-03-20T11:00:00-06:00', speaker: 'Favour Omenai', role: 'Talent acquisition consultant', about: 'How to talk about pay when you get an offer.', flyer: '2027-03-compensation-negotiation.jpg' },
-  { slug: '2027-04-it-cybersecurity-mock-interviews', title: 'Mock interviews for IT and cybersecurity roles', start: '2027-04-10T10:00:00-06:00', end: '2027-04-10T11:00:00-06:00', speaker: 'Toluwani Daramola', about: 'Practise answering interview questions for IT and cybersecurity jobs.' },
+  { slug: '2027-01-interview-prep', topic: 'Job search', title: 'Interview prep and storytelling', start: '2027-01-16T10:00:00-06:00', end: '2027-01-16T11:00:00-06:00', speaker: 'Favour Omenai', role: 'Talent acquisition consultant', about: 'Tips and tricks for telling your story in a Canadian interview.', flyer: '2027-01-interview-prep.jpg' },
+  { slug: '2027-01-newcomer-to-promoted', topic: 'Job search', title: 'From newcomer to promoted', start: '2027-01-30T10:00:00-06:00', end: '2027-01-30T11:00:00-06:00', speaker: 'Princewill Akuma', about: 'Winning your first role abroad and building a LinkedIn presence that gets you seen.', flyer: '2027-01-newcomer-to-promoted.jpg' },
+  { slug: '2027-02-property-management', topic: 'Career pathways', title: 'Careers in property management', start: '2027-02-06T10:00:00-06:00', end: '2027-02-06T11:30:00-06:00', speaker: 'Frances', role: 'Senior property manager', about: 'What property management work looks like and how people in our community get into it.', flyer: '2027-02-property-management.jpg' },
+  { slug: '2027-02-engineering-licensing', topic: 'Career pathways', title: "A Black immigrant's journey to professional engineering licensing in Canada", start: '2027-02-20T10:00:00-06:00', end: '2027-02-20T11:00:00-06:00', speaker: 'Tomisin Michael', about: 'One engineer’s route to a professional licence in Canada.', flyer: '2027-02-engineering-licensing.jpg' },
+  { slug: '2027-03-compensation-negotiation', topic: 'Job search', title: 'Compensation negotiation', start: '2027-03-20T10:00:00-06:00', end: '2027-03-20T11:00:00-06:00', speaker: 'Favour Omenai', role: 'Talent acquisition consultant', about: 'How to talk about pay when you get an offer.', flyer: '2027-03-compensation-negotiation.jpg' },
+  { slug: '2027-04-it-cybersecurity-mock-interviews', topic: 'Technology and AI', title: 'Mock interviews for IT and cybersecurity roles', start: '2027-04-10T10:00:00-06:00', end: '2027-04-10T11:00:00-06:00', speaker: 'Toluwani Daramola', about: 'Practise answering interview questions for IT and cybersecurity jobs.' },
 ];
+
+// Independently organised events: link to the organiser, never collect registrations for them.
+export interface ExternalEvent {
+  title: string;
+  topic: EventTopic;
+  organiser: string;
+  start: string;
+  end: string;
+  timeLabel: string;
+  about: string;
+  url: string;
+}
+
+export const externalEvents: ExternalEvent[] = [
+  {
+    title: 'The state of AI governance 2027',
+    topic: 'Technology and AI',
+    organiser: 'Adaptive Security',
+    start: '2027-01-19T19:00:00Z',
+    end: '2027-01-19T19:45:00Z',
+    timeLabel: 'Tuesday, January 19, 2027 · 2 p.m. Eastern · 45 minutes',
+    about: 'How organisations can identify unmanaged AI use, protect sensitive data and set AI policies. Includes a vendor product demonstration.',
+    url: 'https://www.adaptivesecurity.com/webinar/state-of-ai-governance-2027',
+  },
+];
+
+export const upcomingExternalEvents = (now = new Date()) =>
+  externalEvents.filter((w) => new Date(w.end) > now).sort((a, b) => a.start.localeCompare(b.start));
 
 const TZ = 'America/Edmonton';
 const fmt = (opts: Intl.DateTimeFormatOptions, tz = TZ) => new Intl.DateTimeFormat('en-CA', { timeZone: tz, ...opts });
