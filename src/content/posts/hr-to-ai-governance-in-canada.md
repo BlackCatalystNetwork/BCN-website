@@ -25,7 +25,7 @@ faq:
 ---
 *Rules in this area change quickly. This guide reflects what applies in Canada as of November 2026, so check the official sources before you rely on any of it.*
 
-You don't have to leave HR to build an AI-focused career. Since January 1, 2026, Ontario employers with 25 or more employees must disclose such AI use in covered public job postings. Read [Ontario's posting rules and exceptions](https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job). That puts HR at the centre of how AI is used in hiring.
+You don't have to leave HR to build an AI-focused career. Since January 1, 2026, Ontario employers with 25 or more employees must disclose AI use for screening, assessment or selection in covered public job postings. Read [Ontario's posting rules and exceptions](https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job). That puts HR at the centre of how AI is used in hiring.
 
 AI is already inside HR. It writes job ads, screens resumes, drafts interview questions, answers employee questions and predicts who might leave. Every one of those tools needs someone who understands people, fairness, privacy and the law to decide how it is used. That is HR's job, and it is a strong way into AI work.
 
@@ -54,7 +54,7 @@ Steps 1 and 2 are for everyone.
 - **Why:** much of HR's time goes into writing. A tested prompt library saves your team hours every week and is easy to show in an interview.
 
 ## 3. Fair job postings
-- **Learn:** biased or off-putting language in job ads, requirements that screen people out for no reason, and Ontario's posting rules for employers with 25 or more employees: say if AI is used in hiring, include the pay or pay range, say whether the job is an existing vacancy, and don't require Canadian experience.
+- **Learn:** biased or off-putting language in job ads, requirements that screen people out for no reason, and Ontario's posting rules for employers with 25 or more employees: check the applicable AI disclosure, compensation, vacancy and Canadian-experience rules, including exceptions, before publishing.
 - **Practise:** collect ten real public postings, use AI to check each against those rules and for biased wording, then rewrite the weakest one. Keep the before and after.
 - **Why:** postings are the first place a hiring process becomes unfair or breaks the law. As a newcomer, you may already know first-hand how a "Canadian experience" line shuts people out.
 

@@ -51,7 +51,7 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 
 ### 1. Customer research from reviews
 - **Learn:** how to collect public reviews within each site's rules, sort them into themes with AI, and check the AI's sorting yourself.
-- **Practise:** use our free [review analysis template (Excel)](/downloads/BCN-review-analysis-template.xlsx). Collect a few hundred public reviews of one product and two or three competitors, tag each as a complaint or a reason to buy, and let the template count the themes. Then write 20 ad opening lines in the customers' own words.
+- **Practise:** use our free [review analysis template (Excel)](/downloads/BCN-review-analysis-template.xlsx). Collect a few hundred public reviews of one product and two or three competitors, tag each as a complaint or a reason to buy, and let the template count the themes. Then draft 20 ad openings based on the themes, without reproducing identifiable customer quotes or presenting invented testimonials as real.
 
   A preview of the sample reviews in the template (it adds a Themes sheet that counts them, and a sheet for ad opening lines):
 
@@ -123,6 +123,8 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 - **Learn:** what an AI agent is (a tool that takes actions, not just writes text), how to run one on a schedule, and the safeguards: spending limits, a log of every action with its reason, and a person approving anything that spends money.
 - **Practise:** on a test account or made-up data, build an agent that checks campaign results every day, flags ads that cost far more than your target, and drafts, but does not make, the changes it recommends.
 - **Why:** more and more ad accounts use automation, and agents given the same rules and data tend to perform alike. What sets one apart is better inputs, the customer insight, clean data and honest measurement that projects 1 to 10 build.
+
+Before running a real campaign, check the [CRTC's anti-spam requirements](https://crtc.gc.ca/eng/internet/anti/reg.htm), [Competition Bureau guidance on misleading claims](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/false-or-misleading-representations) and the [Canadian privacy regulators' generative AI principles](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/). Use the rules applicable to your campaign and audience.
 
 ## What the tools can't do for you
 - **AI amplifies your judgement, good or bad.** It will scale a weak idea as quickly as a strong one. Customer understanding and taste are still yours to bring.
