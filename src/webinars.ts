@@ -65,7 +65,7 @@ export interface ExternalEvent {
 
 export const externalEvents: ExternalEvent[] = [
   {
-    title: 'The State of AI Governance 2027',
+    title: 'The state of AI governance 2027',
     topic: 'Technology and AI',
     organiser: 'Adaptive Security',
     start: '2027-01-19T19:00:00Z',
