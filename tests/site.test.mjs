@@ -525,7 +525,7 @@ test('events hub has live and on-demand sections with progressive enhancement', 
   for (const id of ['upcoming', 'recordings', 'resources', 'past']) assert.match(hub, new RegExp('id="' + id + '"'));
   assert.match(hub, /id="event-topic"/);
   assert.match(hub, /data-event-filters[^>]*hidden|hidden[^>]*data-event-filters/);
-  assert.match(hub, /<script src="\/js\/upcoming\.js" defer><\/script>/);
+  assert.match(hub, /<script\b(?=[^>]*\bsrc="\/js\/upcoming\.js")(?=[^>]*\bdefer\b)[^>]*><\/script>/);
   assert.ok(existsSync(join(dist, 'js/upcoming.js')));
   for (const event of upcomingWebinars) {
     assert.ok(eventTopics.includes(event.topic));
