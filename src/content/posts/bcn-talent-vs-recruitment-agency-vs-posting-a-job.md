@@ -51,7 +51,7 @@ BCN Talent is the recruitment service of Black Catalyst Network, a community of 
 - **Cost:** nothing upfront, and you only pay if you hire. Pricing depends on the role; Banks will walk you through it on a call. Candidates never pay.
 - **Your time:** lower. An in-house HR professional screens every candidate before you see them.
 - **Who you reach:** experienced professionals from BCN's community, across finance and accounting, compliance, administration, project coordination, technology, customer success and marketing.
-- **If the hire doesn't work out:** placed candidates come with a 90-day replacement guarantee.
+- **If the hire doesn't work out:** placed candidates come with a replacement guarantee.
 - **What we don't fill:** roles that need a licence, such as engineering, healthcare or skilled trades.
 
 BCN is a certified Black business (BEBC #B8001).
