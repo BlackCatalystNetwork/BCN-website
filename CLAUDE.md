@@ -4,6 +4,8 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 
 **The main repo, `BlackCatalystNetwork/BCN`, is the source of truth.** Its CLAUDE.md, and `context/BCN_MASTER.md` in the private repo `BlackCatalystNetwork/BCN-private` (moved 2026-12-05), hold every BCN decision. This file repeats only what the website needs. If the two ever disagree, the main repo wins: fix this file to match.
 
+The main repo's `SECURITY.md` (what BCN protects, and what agents may do alone, must ask about, or must never do) and `PRODUCT.md` (who the site and app are for, and the product principles) apply here too. Read them before building a feature or changing security settings.
+
 ## How Claude works here (Opus 5.6, Banks 2026-12-22)
 - **Tests:** run the tests for what you changed, once, and `npm test` once before you merge. Don't benchmark or re-run passing tests unless Banks asks. For risky changes (security headers, the editor sign-in, the Holiday Exchange data) check as much as you need.
 - **Scope:** do what was asked, in a way that keeps the UX/DX/AX rule (main repo). List other work worth doing at the end and leave it alone.
