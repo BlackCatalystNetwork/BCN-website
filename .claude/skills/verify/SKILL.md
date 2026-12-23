@@ -19,7 +19,9 @@ node .claude/skills/verify/scripts/walk_site.mjs
 The script serves `dist/` itself with the `/*` headers from `public/_headers` (the same
 Content-Security-Policy Cloudflare sends), so a new inline style or outside script shows up as a
 console error here instead of on live. Outside requests (YouTube thumbnails, Cloudflare's visit
-counter) are answered empty locally.
+counter) are blocked here and on live, and only their own failed loads are ignored. Don't answer
+the visit counter with an empty file: Cloudflare puts an integrity hash on it, so an empty one shows
+as a console error on every page (2026-12-23).
 
 What it checks, one PASS / FAIL line each:
 - every page in the sitemap, on desktop and on a phone: loads, one h1, no console or CSP errors,
@@ -47,8 +49,8 @@ Banks publishes; never deploy. Once she has:
 node .claude/skills/verify/scripts/walk_site.mjs --base https://blackcatalystnetwork.ca
 ```
 
-On live it also checks the security headers, follows redirects, and still blocks Cloudflare's
-visit counter so the check never shows up in Banks's visitor stats.
+On live it also checks the security headers, follows redirects, and blocks Cloudflare's visit
+counter and YouTube thumbnails, so the check never shows up in Banks's visitor stats.
 
 **From a cloud session blackcatalystnetwork.ca is blocked** (connect_rejected). Ask Banks to allow
 the host in the cloud environment's network settings, run it on her Mac through Remote Control, or

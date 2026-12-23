@@ -65,12 +65,18 @@ pages.length ? pass(`sitemap lists ${pages.length} pages`) : fail('sitemap lists
 const links = new Set();
 for (const [label, opts] of [['desktop', {}], ['phone', devices['iPhone 13']]]) {
   const ctx = await browser.newContext(opts);
-  // Never count as a visit in Banks's stats; locally, answer every outside request empty
-  // (the cloud machine can't reach YouTube thumbnails anyway).
-  await ctx.route((u) => u.hostname.endsWith('cloudflareinsights.com') || (!LIVE && u.origin !== BASE),
-    (r) => r.fulfill({ status: 204, body: '' }));
+  // Outside requests (Cloudflare's visit counter, YouTube thumbnails) are blocked: a walk never
+  // counts as a visit in Banks's stats, and cloud machines can't reach those hosts anyway.
+  // Blocking runs after the CSP check, so a CSP break still shows as a console error.
+  // Aborted, not answered empty: an empty visit counter fails the integrity hash Cloudflare puts on it.
+  const blocked = new Set();
+  await ctx.route((u) => u.origin !== new URL(BASE).origin, (r) => { blocked.add(r.request().url()); r.abort(); });
   const page = await ctx.newPage();
-  page.on('console', (m) => { if (m.type() === 'error') fail(`${label}: console error on ${page.url()}: ${m.text()}`); });
+  page.on('console', (m) => {
+    if (m.type() !== 'error') return;
+    if (m.text().startsWith('Failed to load resource') && blocked.has(m.location().url)) return;
+    fail(`${label}: console error on ${page.url()}: ${m.text()}`);
+  });
   page.on('pageerror', (e) => fail(`${label}: script error on ${page.url()}: ${e.message}`));
   for (const p of pages) {
     const res = await page.goto(BASE + p, { waitUntil: 'load' });
