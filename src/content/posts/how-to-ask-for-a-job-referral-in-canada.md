@@ -11,6 +11,13 @@ summary:
   - "Ask about a specific opening, not every job at the company."
   - "Prepare a relevant resume and a short explanation of your fit."
   - "A referral is voluntary and does not guarantee an interview."
+faq:
+  - q: "What should I include in a job referral request?"
+    a: "Share a specific job posting, a relevant resume and a short explanation of how your experience fits the role."
+  - q: "Does a referral guarantee an interview?"
+    a: "No. A referral is voluntary and the employer still decides who moves forward."
+  - q: "What if someone does not respond?"
+    a: "Respect their time and continue applying through other channels."
 ---
 
 A referral can introduce you to a hiring process, but it is not a substitute for meeting the role requirements. Before reaching out, make it easy for the other person to understand the request.

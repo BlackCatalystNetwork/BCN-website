@@ -11,6 +11,13 @@ summary:
   - "Confirm vacancies using independently located company contact details."
   - "Do not pay to unlock work or forward money through your bank account."
   - "Use the Canadian Anti-Fraud Centre for reporting guidance."
+faq:
+  - q: "How can I check whether a job offer is genuine?"
+    a: "Find the company website and contact details independently, and confirm the vacancy through a trusted channel."
+  - q: "Should I pay to unlock work or accept a transfer for a recruiter?"
+    a: "Do not pay to unlock work or forward funds through your personal bank account."
+  - q: "Where can I report suspected employment fraud in Canada?"
+    a: "Use the Canadian Anti-Fraud Centre reporting guidance."
 ---
 
 A professional-looking message, familiar company name or social media profile is not proof that a job offer is genuine. Scammers can impersonate real employers and send convincing messages.
