@@ -212,7 +212,7 @@ test('the menu links to the guides, and the link lands on them', () => {
 });
 
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
-const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT)$/;
+const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT|Python)$/;
 test('headings and menu use sentence case, like the career app', () => {
   for (const { path, html } of pages) {
     // YouTube video titles come from the channel feed as written on YouTube, so video cards are skipped
