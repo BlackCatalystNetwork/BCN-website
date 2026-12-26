@@ -9,6 +9,9 @@
 /contact-us /contact/ 301
 /blog /resources/ 301
 /pricing-table /resources/ 301
+# Legacy FAQ page: send visitors to the current job-seeker questions.
+/faqs/ /resources/#faq 301
+/faqs /resources/#faq 301
 /how-to-convert-your-nigerian-resume-to-canadian-format/ /resources/how-to-convert-your-nigerian-resume-to-canadian-format/ 301
 /how-to-get-in-job-in-marketing-communications-in-canada/ /resources/how-to-get-a-job-in-marketing-communications-in-canada/ 301
 /architecture-here-is-not-for-the-faint-hearted-how-a-foreign-trained-architect-rebuilt-his-career-in-canada/ /resources/nigerian-architect-to-working-in-canada/ 301

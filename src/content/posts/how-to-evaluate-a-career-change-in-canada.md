@@ -11,6 +11,13 @@ summary:
   - "Start with transferable experience rather than a new certificate."
   - "Compare real job requirements in your location."
   - "Test a transition with a small relevant project before investing heavily."
+faq:
+  - q: "Where should I start when changing careers in Canada?"
+    a: "Identify your transferable skills and compare them with actual job requirements in your location."
+  - q: "Should I get a certificate before switching careers?"
+    a: "Check whether the roles you want ask for it before paying for training. Compare the cost and time with what the credential could help you demonstrate."
+  - q: "How can I test a career change?"
+    a: "Try a small project or another practical way to demonstrate the skills before committing to expensive training."
 ---
 
 A career change can make sense when your current path no longer offers the work or progression you want. But paying for a course because a role sounds promising is not the same as evaluating a transition.

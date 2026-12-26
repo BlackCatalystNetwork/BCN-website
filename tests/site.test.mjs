@@ -542,3 +542,19 @@ test('events hub has live and on-demand sections with progressive enhancement', 
   }
   assert.doesNotMatch(hub, /meet\.google\.com|zoom\.us\/j\//i, 'private meeting links must not be published');
 });
+
+test('legacy FAQ redirects and guide-to-role links remain crawlable', async () => {
+  const redirects = readFileSync(join(dist, '_redirects'), 'utf8');
+  for (const from of ['/faqs/', '/faqs']) {
+    assert.ok(redirects.split('\n').includes(`${from} /resources/#faq 301`));
+  }
+  assert.match(readFileSync(join(dist, 'resources/index.html'), 'utf8'), /id="faq"/);
+  const { guideRoleLinks } = await import('../src/guideRoleLinks.ts');
+  for (const [guide, role] of Object.entries(guideRoleLinks)) {
+    const html = readFileSync(join(dist, 'resources', guide, 'index.html'), 'utf8');
+    assert.ok(html.includes(`href="https://careers.blackcatalystnetwork.ca/careers/skills/${role.slug}/"`), guide);
+    assert.ok(html.includes(`${role.label} skills in Canada`), guide);
+  }
+  assert.match(readFileSync(join(dist, 'tools/canadian-resume-checker/index.html'), 'utf8'), /Canadian resume checklist/);
+  assert.match(readFileSync(join(dist, 'tools/canadian-job-titles-lookup/index.html'), 'utf8'), /Canadian job title equivalents/);
+});

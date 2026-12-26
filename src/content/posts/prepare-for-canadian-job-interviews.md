@@ -11,6 +11,13 @@ summary:
   - "Prepare examples mapped to the job description."
   - "Use AI to practise, not invent achievements."
   - "Follow up professionally and keep other applications moving."
+faq:
+  - q: "What should I practise before an interview?"
+    a: "Prepare examples that show how your experience relates to the job description. Practise explaining your actions and results clearly."
+  - q: "Can AI help with interview preparation?"
+    a: "Yes. Use whichever AI assistant you have available to roleplay as an interviewer and give feedback on your answers. Remove sensitive information and verify its suggestions."
+  - q: "What should I do after an interview?"
+    a: "Follow up professionally and keep other applications moving."
 ---
 
 Start with the job description, not a list of generic questions. An interviewer needs to understand how your experience applies to the work they are hiring for.

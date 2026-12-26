@@ -6,6 +6,7 @@ import PostCard from '../../components/PostCard.astro';
 import Faq from '../../components/Faq.astro';
 import { ldJson } from '../../seo';
 import { site } from '../../site.config';
+import { guideRoleLinks } from '../../guideRoleLinks';
 
 export async function getStaticPaths() {
   const posts = await publishedPosts();
@@ -41,6 +42,7 @@ const breadcrumbs = {
     { '@type': 'ListItem', position: 3, name: post.data.title, item: url },
   ],
 };
+const roleLink = guideRoleLinks[post.id];
 const forEmployers = post.data.topic === 'Hiring in Canada';
 const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
 ---
@@ -63,6 +65,7 @@ const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
       {!forEmployers && (
         <aside class="next">
           <h2>Your next step</h2>
+          {roleLink && <p>Explore the skills and qualifications for this role in the free career app: <a href={`${site.skillsByRole}${roleLink.slug}/`}>{roleLink.label} skills in Canada</a>.</p>}
           <p>Join a free BCN webinar with professionals already working in your field, or see which Canadian roles match your experience.</p>
           <div class="actions">
             <a class="btn" href="/webinars/">See upcoming and past webinars</a>

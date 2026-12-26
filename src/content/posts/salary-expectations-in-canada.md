@@ -11,6 +11,13 @@ summary:
   - "Research the role and region before discussing pay."
   - "Compare like-for-like compensation and working hours."
   - "You can ask for the employer's budget before sharing a range."
+faq:
+  - q: "How do I prepare a salary range?"
+    a: "Research the role and location, and compare compensation for jobs with similar responsibilities and hours."
+  - q: "Can I ask the recruiter for the salary budget?"
+    a: "Yes. You can ask what range the employer has budgeted for the role before sharing your own."
+  - q: "What should I compare besides base salary?"
+    a: "Review working hours, bonuses, benefits and other compensation before deciding whether an offer meets your needs."
 ---
 
 A salary conversation is easier when you have researched the role rather than converting a salary from another country into Canadian dollars.
