@@ -3,6 +3,8 @@ title: "How to spot job scams in Canada"
 description: "Check unfamiliar recruiters and job offers, recognize warning signs and know where to report suspected employment fraud."
 date: 2026-12-26
 topic: Job search foundations
+image: /images/uploads/guide-choose-an-ai-tool-for-your-resume.jpg
+imageAlt: "A professional at a desk with a laptop and printed charts"
 author: Black Catalyst Network
 draft: false
 summary:
@@ -38,3 +40,8 @@ Stop communicating and do not send further money or personal information. Preser
 Share the employer's original vacancy link where possible, rather than a forwarded screenshot. Avoid passing around private recruiter phone numbers or unverified forms. Check that a posting is still open before forwarding it.
 
 BCN provides job-search preparation resources, not a guarantee that an external vacancy is genuine. Always verify offers independently.
+
+## Related preparation guides
+
+- [How to evaluate a career change in Canada](/resources/how-to-evaluate-a-career-change-in-canada/)
+- [How to answer salary expectation questions in Canada](/resources/salary-expectations-in-canada/)

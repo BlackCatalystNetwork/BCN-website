@@ -3,6 +3,8 @@ title: "How to prepare for Canadian job interviews"
 description: "Build a role-specific interview story bank, use AI carefully, and handle screening calls, rescheduling and follow-ups."
 date: 2026-12-26
 topic: Job search foundations
+image: /images/uploads/guide-how-to-convert-your-nigerian-resume-to-canadian-format.jpg
+imageAlt: "A professional in a suit reviewing papers at a desk"
 author: Black Catalyst Network
 draft: false
 summary:
@@ -42,3 +44,8 @@ Avoid assuming that one cancellation means you are rejected. Equally, do not put
 Write down the questions you were asked while they are fresh. Send a short thank-you message if appropriate, record the promised decision date and make a single follow-up after that date if there is no update.
 
 Download the [free BCN job tracker](/downloads/BCN-job-tracker-template.xlsx) and keep your own copy. Use the [role skills library](https://careers.blackcatalystnetwork.ca/careers/skills/) to identify what to practise next.
+
+## Related preparation guides
+
+- [How to answer salary expectation questions in Canada](/resources/salary-expectations-in-canada/)
+- [How to ask for a job referral in Canada](/resources/how-to-ask-for-a-job-referral-in-canada/)

@@ -3,6 +3,8 @@ title: "How to answer salary expectation questions in Canada"
 description: "Research role and location benchmarks, prepare a salary range, and clarify pay and benefits before accepting an offer."
 date: 2026-12-26
 topic: Job search foundations
+image: /images/uploads/guide-how-to-read-a-canadian-job-offer.jpg
+imageAlt: "Two colleagues going over documents at a desk"
 author: Black Catalyst Network
 draft: false
 summary:
@@ -40,3 +42,8 @@ You can politely redirect the conversation toward the role and your expectations
 Request the terms in writing. Check whether the headline compensation is guaranteed base pay or includes performance-related amounts, and ask how benefits and hours work. Read the [BCN guide to Canadian job offers](/resources/how-to-read-a-canadian-job-offer/) for questions to consider before agreeing.
 
 The goal is a clear, informed conversation. No benchmark guarantees that a particular employer will offer that amount.
+
+## Related preparation guides
+
+- [How to spot job scams in Canada](/resources/how-to-spot-job-scams-in-canada/)
+- [How to prepare for Canadian job interviews](/resources/prepare-for-canadian-job-interviews/)

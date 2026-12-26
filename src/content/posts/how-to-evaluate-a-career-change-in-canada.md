@@ -3,6 +3,8 @@ title: "How to evaluate a career change in Canada"
 description: "Compare transferable skills, career options, certification costs and practical ways to build experience before making a career pivot."
 date: 2026-12-26
 topic: Job search foundations
+image: /images/uploads/guide-how-to-get-a-job-in-marketing-communications-in-canada.jpg
+imageAlt: "A team working at a long table in a bright office"
 author: Black Catalyst Network
 draft: false
 summary:
@@ -46,3 +48,8 @@ A career move may take several steps. Look for adjacent roles where your existin
 Set a small experiment: review ten relevant postings, speak with two professionals if possible, complete one practice project and compare the skills you used with the role description. Revisit your plan before you commit to paid training or leave a job.
 
 The [BCN Career App](https://careers.blackcatalystnetwork.ca/) can help identify roles and skill gaps. Its match scores show alignment, not an estimate of your chance of employment.
+
+## Related preparation guides
+
+- [How to ask for a job referral in Canada](/resources/how-to-ask-for-a-job-referral-in-canada/)
+- [How to spot job scams in Canada](/resources/how-to-spot-job-scams-in-canada/)

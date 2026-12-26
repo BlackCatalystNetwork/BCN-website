@@ -3,6 +3,8 @@ title: "How to ask for a job referral in Canada"
 description: "Prepare a respectful referral request, check your fit and make it easy for someone to decide whether they can help."
 date: 2026-12-26
 topic: Job search foundations
+image: /images/uploads/guide-what-product-hiring-managers-want-to-see.jpg
+imageAlt: "A team putting their hands together over a meeting table"
 author: Black Catalyst Network
 draft: false
 summary:
@@ -37,3 +39,8 @@ Thank them and keep applying through the normal process. One courteous follow-up
 Use the [BCN resume checker](https://careers.blackcatalystnetwork.ca/careers/resume-check/) to review your resume and the [career skills library](https://careers.blackcatalystnetwork.ca/careers/skills/) to identify gaps. The [BCN Career App](https://careers.blackcatalystnetwork.ca/) also has an opt-in member directory for professional connections. Being in the directory does not mean a person offers referrals, and a connection does not guarantee a job.
 
 If your main barrier is interview practice rather than access to employers, ask whether the person is available for a short practice session instead. Be specific about the role and what you want feedback on.
+
+## Related preparation guides
+
+- [How to prepare for Canadian job interviews](/resources/prepare-for-canadian-job-interviews/)
+- [How to evaluate a career change in Canada](/resources/how-to-evaluate-a-career-change-in-canada/)
