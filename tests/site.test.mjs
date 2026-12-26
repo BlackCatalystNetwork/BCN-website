@@ -563,7 +563,7 @@ test('legacy FAQ redirects and guide-to-role links remain crawlable', async () =
 test('illustrative stock images are labelled, self-hosted and responsive', () => {
   for (const [page, name] of [['webinars/index.html', 'online-learning'], ['resources/index.html', 'career-research'], ['index.html', 'career-notes']]) {
     const html = readFileSync(join(dist, page), 'utf8');
-    const figure = [...html.matchAll(/<figure[^>]*>[\\s\\S]*?<\\/figure>/g)].map(m => m[0]).find(f => f.includes('/images/photos/' + name + '-1000.webp'));
+    const figure = [...html.matchAll(/<figure[^>]*>[\s\S]*?<\/figure>/g)].map(m => m[0]).find(f => f.includes('/images/photos/' + name + '-1000.webp'));
     assert.ok(figure, page + ': stock image missing');
     assert.match(figure, /Illustrative stock photo/);
     assert.match(figure, /alt="[^"]+"/);
