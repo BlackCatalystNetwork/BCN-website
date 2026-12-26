@@ -558,3 +558,61 @@ test('legacy FAQ redirects and guide-to-role links remain crawlable', async () =
   assert.match(readFileSync(join(dist, 'tools/canadian-resume-checker/index.html'), 'utf8'), /Canadian resume checklist/);
   assert.match(readFileSync(join(dist, 'tools/canadian-job-titles-lookup/index.html'), 'utf8'), /Canadian job title equivalents/);
 });
+
+// Image audit (2026-12-26): alt text, sizes and cover photos are checked on every build, not by eye.
+const imgTags = (html) => html.match(/<img\b[^>]*>/g) ?? [];
+const attr = (tag, name) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
+
+test('every image has alt text, a width and a height', () => {
+  // Empty alt only where the text next to the image already says the same: YouTube thumbnails and upcoming webinar flyers.
+  const decorative = (tag) => /i\.ytimg\.com|class="event-flyer"/.test(tag);
+  for (const { path, html } of pages) {
+    for (const tag of imgTags(html)) {
+      const alt = attr(tag, 'alt');
+      assert.ok(alt !== undefined, `${path}: image without an alt attribute: ${tag}`);
+      assert.ok(attr(tag, 'width') && attr(tag, 'height'), `${path}: give this image a width and height so the page doesn't jump: ${tag}`);
+      if (decorative(tag)) continue;
+      assert.ok(alt.trim().length >= 10, `${path}: describe this image (alt is empty or too short): ${tag}`);
+      assert.doesNotMatch(alt, /\.(jpe?g|png|webp|gif)\b|^(image|photo|picture|img)\b/i, `${path}: alt text should say what the image shows: ${tag}`);
+    }
+  }
+});
+
+function jpegSize(path) {
+  const b = readFileSync(path);
+  if (b[0] !== 0xff || b[1] !== 0xd8) return null;
+  for (let i = 2; i < b.length - 9;) {
+    if (b[i] !== 0xff) { i++; continue; }
+    const marker = b[i + 1];
+    if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
+      return { height: b.readUInt16BE(i + 5), width: b.readUInt16BE(i + 7) };
+    }
+    i += 2 + b.readUInt16BE(i + 2);
+  }
+  return null;
+}
+
+test('every guide has its own 1200x675 JPEG cover under 160 KB (Banks: never reuse another guide\'s photo)', () => {
+  const postsDir = new URL('../src/content/posts/', import.meta.url).pathname;
+  const seen = new Map();
+  for (const name of readdirSync(postsDir).filter((n) => n.endsWith('.md'))) {
+    const front = readFileSync(join(postsDir, name), 'utf8').split(/^---$/m)[1] ?? '';
+    if (/^draft:\s*true/m.test(front)) continue;
+    const image = front.match(/^image:\s*['"]?([^'"\n]+)/m)?.[1]?.trim();
+    if (!image) continue; // the cover-photo test above reports it
+    const file = new URL(`../public${image}`, import.meta.url).pathname;
+    if (!existsSync(file)) continue;
+    const bytes = readFileSync(file);
+    const key = `${bytes.length}:${bytes.subarray(0, 4096).toString('base64')}`;
+    assert.ok(!seen.has(image) && !seen.has(key), `${name}: uses the same cover photo as ${seen.get(image) ?? seen.get(key)}; pick a spare or ask Banks for more`);
+    seen.set(image, name); seen.set(key, name);
+    assert.deepEqual(jpegSize(file), { width: 1200, height: 675 }, `${name}: cover must be a 1200x675 JPEG`);
+    assert.ok(bytes.length <= 160 * 1024, `${name}: cover is ${Math.round(bytes.length / 1024)} KB, keep it under ~150 KB`);
+  }
+});
+
+test('member stories carry no photos, so no stock model reads as a member', () => {
+  const html = pages.find((p) => p.path === 'stories/index.html').html;
+  const main = html.split('<main')[1].split('</main>')[0];
+  assert.equal(imgTags(main).length, 0, 'stories/: keep photos off the member stories page');
+});

@@ -3,8 +3,8 @@ title: "How to prepare for Canadian job interviews"
 description: "Build a role-specific interview story bank, use AI carefully, and handle screening calls, rescheduling and follow-ups."
 date: 2026-12-26
 topic: Job search foundations
-image: /images/uploads/guide-how-to-convert-your-nigerian-resume-to-canadian-format.jpg
-imageAlt: "A professional in a suit reviewing papers at a desk"
+image: /images/uploads/guide-prepare-for-canadian-job-interviews.jpg
+imageAlt: "A woman in glasses shakes an interviewer's hand from her seat in a lounge"
 author: Black Catalyst Network
 draft: false
 summary:
