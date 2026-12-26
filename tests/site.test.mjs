@@ -212,7 +212,7 @@ test('the menu links to the guides, and the link lands on them', () => {
 });
 
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
-const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT)$/;
+const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT|Python)$/;
 test('headings and menu use sentence case, like the career app', () => {
   for (const { path, html } of pages) {
     // YouTube video titles come from the channel feed as written on YouTube, so video cards are skipped
@@ -557,4 +557,17 @@ test('legacy FAQ redirects and guide-to-role links remain crawlable', async () =
   }
   assert.match(readFileSync(join(dist, 'tools/canadian-resume-checker/index.html'), 'utf8'), /Canadian resume checklist/);
   assert.match(readFileSync(join(dist, 'tools/canadian-job-titles-lookup/index.html'), 'utf8'), /Canadian job title equivalents/);
+});
+
+
+test('illustrative stock images are labelled, self-hosted and responsive', () => {
+  for (const [page, name] of [['webinars/index.html', 'online-learning'], ['resources/index.html', 'career-research'], ['index.html', 'career-notes']]) {
+    const html = readFileSync(join(dist, page), 'utf8');
+    const figure = [...html.matchAll(/<figure[^>]*>[\s\S]*?<\/figure>/g)].map(m => m[0]).find(f => f.includes('/images/photos/' + name + '-1000.webp'));
+    assert.ok(figure, page + ': stock image missing');
+    assert.match(figure, /Illustrative stock photo/);
+    assert.match(figure, /alt="[^"]+"/);
+    assert.match(figure, /srcset=/);
+    for (const w of [600, 1000]) assert.ok(existsSync(join(dist, 'images/photos/' + name + '-' + w + '.webp')));
+  }
 });

@@ -19,7 +19,8 @@ const startHere = START.map((id) => posts.find((p) => p.id === id)).filter((p) =
 ---
 <Base title="Free career tools and guides for newcomers in Canada" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
   <section class="section hub-head feature">
-    <div class="wrap">
+    <div class="wrap photo-split stock-hero">
+      <div class="stock-hero-copy">
       <p class="eyebrow">For job seekers</p>
       <h1>Free career tools and guides for newcomers in Canada</h1>
       <p class="lead">Translate your international experience, fix Canadian resume red flags, and follow step-by-step guides from professionals who already made the move.</p>
@@ -31,6 +32,11 @@ const startHere = START.map((id) => posts.find((p) => p.id === id)).filter((p) =
         <li><a href="#guides">Career guides ({posts.length}) ↓</a></li>
         <li><a href="#workshops">Workshops ↓</a></li>
       </ul>
+      </div>
+      <figure class="stock-figure">
+        <img class="photo" src="/images/photos/career-research-1000.webp" srcset="/images/photos/career-research-600.webp 600w, /images/photos/career-research-1000.webp 1000w" sizes="(max-width: 760px) calc(100vw - 40px), 45vw" width="1000" height="750" alt="A man wearing glasses working on a laptop" fetchpriority="high" decoding="async" />
+        <figcaption>Illustrative stock photo</figcaption>
+      </figure>
     </div>
   </section>
 

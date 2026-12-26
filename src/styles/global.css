@@ -230,3 +230,11 @@ html[data-reduce-motion="true"] *, html[data-reduce-motion="true"] *::before, ht
 html[data-reduce-motion="true"] .card:hover, html[data-reduce-motion="true"] .btn:hover { transform: none !important; }
 @media (max-width: 520px) { .display-options { grid-template-columns: minmax(0,1fr); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+/* Illustrative stock imagery is not documentary evidence of BCN events or members. */
+.stock-figure { margin: 0; min-width: 0; }
+.stock-figure figcaption { margin-top: 8px; font-size: 0.875rem; color: var(--muted); }
+.feature .stock-figure figcaption { color: #d4e2ec; }
+.stock-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.stock-hero-copy { min-width: 0; }
+@media (max-width: 760px) { .stock-hero { grid-template-columns: minmax(0, 1fr); } }
