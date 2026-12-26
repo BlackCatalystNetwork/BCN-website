@@ -23,18 +23,18 @@ For a business analyst, practise explaining how you clarified stakeholder requir
 
 ## Use an AI assistant for mock interviews
 
-You do not have to wait for a recruiter to schedule an interview. Practise with an AI assistant such as [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/) or [ChatGPT](https://chatgpt.com/). Choose the tool you already have access to. They have their own account requirements, pricing and privacy terms.
+You do not have to wait for a recruiter to schedule an interview. Practise with an AI assistant such as [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/) or [ChatGPT](https://chatgpt.com/). Use any AI assistant you have handy. These are examples, not requirements; you do not need to buy a particular subscription. They have their own account requirements, pricing and privacy terms.
 
-Copy this prompt and add a public job description and a short, anonymized summary of your experience:
+Upload the public job description into your AI assistant if it supports file uploads. Otherwise, paste the text directly. Add a short, anonymized summary of your experience if needed, then copy this prompt:
 
-> Act as my interview practice partner for [target role]. I will provide the public job description and an anonymized summary of my experience. Ask one relevant question at a time and wait for my answer. Ask realistic follow-up questions. After each answer, tell me what was clear, what evidence is missing and how I could improve. At the end, suggest three skills or examples to practise. Do not invent experience, qualifications or results for me.
+> Roleplay as an interviewer hiring for the role in this job description. Ask one relevant question at a time and wait for my answer. Ask realistic follow-up questions. After each answer, rate it from 1 to 5 on relevance, clarity and strength of evidence. Explain each rating, identify what is missing and let me try again. At the end, summarize what I did well and the three areas I should practise next. Use only the experience I provide. Do not invent qualifications, achievements or results.
 
 Run the exercise in stages:
 
 1. Practise an initial recruiter screening, including your motivation and relevant experience.
 2. Ask for questions about the essential responsibilities in the job description.
 3. Answer in your own words. Practise aloud if possible, or type your answer, and ask for one follow-up question.
-4. Ask the assistant to review which of your examples lacked context, evidence or a clear outcome.
+4. Review the ratings and explanations for relevance, clarity and evidence. Ask what would make each answer stronger, then try again. Treat the ratings as practice feedback, not a prediction of how an actual hiring manager will assess you.
 5. Repeat the difficult questions without reading a scripted answer.
 
 Remove private customer data, names, confidential employer material, contact details and identity numbers from your practice examples. Do not upload an unredacted resume. Check the AI feedback yourself: it may misunderstand the role or suggest experience you do not have. AI is useful for preparation, not for secretly answering questions during a live assessment or making up achievements.
