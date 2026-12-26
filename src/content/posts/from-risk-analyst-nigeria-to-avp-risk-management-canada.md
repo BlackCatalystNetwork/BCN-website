@@ -73,7 +73,7 @@ He had worked in the field for roughly two years at that point. That experience 
 
 He also believes completing the CFA program helped his resume get attention. At his final interview, the general manager mentioned having sat CFA Level 1 and knowing how demanding the program was. The credential gave the interviewers a familiar reference point, but he still had to demonstrate his knowledge himself.
 
-### Why he recommends looking beyond Canada's largest banks
+### Why he recommends looking beyond the largest Canadian banks
 
 In his view, international banks with smaller Canadian operations may face a different recruitment challenge from the major domestic banks. They compete for a smaller talent pool, and he believes some are more willing to consider qualified candidates with overseas experience. That is his assessment, not a rule about how every bank hires.
 
