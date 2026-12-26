@@ -3,8 +3,8 @@ title: "How to answer salary expectation questions in Canada"
 description: "Research role and location benchmarks, prepare a salary range, and clarify pay and benefits before accepting an offer."
 date: 2026-12-26
 topic: Job search foundations
-image: /images/uploads/guide-how-to-read-a-canadian-job-offer.jpg
-imageAlt: "Two colleagues going over documents at a desk"
+image: /images/uploads/guide-salary-expectations-in-canada.jpg
+imageAlt: "Two professionals shake hands beside a meeting table in an office"
 author: Black Catalyst Network
 draft: false
 summary:

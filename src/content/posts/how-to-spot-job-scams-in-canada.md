@@ -3,8 +3,8 @@ title: "How to spot job scams in Canada"
 description: "Check unfamiliar recruiters and job offers, recognize warning signs and know where to report suspected employment fraud."
 date: 2026-12-26
 topic: Job search foundations
-image: /images/uploads/guide-choose-an-ai-tool-for-your-resume.jpg
-imageAlt: "A professional at a desk with a laptop and printed charts"
+image: /images/uploads/guide-how-to-spot-job-scams-in-canada.jpg
+imageAlt: "A woman reads something on her laptop at home"
 author: Black Catalyst Network
 draft: false
 summary:

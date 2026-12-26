@@ -3,8 +3,8 @@ title: "How to ask for a job referral in Canada"
 description: "Prepare a respectful referral request, check your fit and make it easy for someone to decide whether they can help."
 date: 2026-12-26
 topic: Job search foundations
-image: /images/uploads/guide-what-product-hiring-managers-want-to-see.jpg
-imageAlt: "A team putting their hands together over a meeting table"
+image: /images/uploads/guide-how-to-ask-for-a-job-referral-in-canada.jpg
+imageAlt: "Two women shake hands across a small table"
 author: Black Catalyst Network
 draft: false
 summary:

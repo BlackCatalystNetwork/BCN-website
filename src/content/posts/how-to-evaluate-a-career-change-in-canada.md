@@ -3,8 +3,8 @@ title: "How to evaluate a career change in Canada"
 description: "Compare transferable skills, career options, certification costs and practical ways to build experience before making a career pivot."
 date: 2026-12-26
 topic: Job search foundations
-image: /images/uploads/guide-how-to-get-a-job-in-marketing-communications-in-canada.jpg
-imageAlt: "A team working at a long table in a bright office"
+image: /images/uploads/guide-how-to-evaluate-a-career-change-in-canada.jpg
+imageAlt: "A woman works at a desk in a busy open-plan office"
 author: Black Catalyst Network
 draft: false
 summary:
